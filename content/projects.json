@@ -11,8 +11,7 @@
     "approach": "The geometry of the traditional Nam Ton vessel informs curved enclosures and interconnected circular volumes. Clay plaster and terracotta connect the architecture to local material culture.",
     "cover": "/Vesscape.png",
     "gallery": [
-      "/Vesscape.png",
-      "/images/Screenshot%202026-09-16%20154845.png"
+      "/Vesscape.png"
     ]
   },
   {
@@ -24,9 +23,7 @@
     "summary": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.",
     "subtitle": "Regenerative Urban Design",
     "overview": "A group competition proposal for Changzhou Island, Guangzhou, addressing climate risk, cultural erosion and economic stagnation.",
-    "approach": "Sustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management.",
-    "cover": "",
-    "gallery": []
+    "approach": "Sustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management."
   },
   {
     "slug": "talat-phlu",
@@ -38,9 +35,9 @@
     "subtitle": "Urban Infill",
     "overview": "A mixed-use residential proposal that introduces communal courtyards, rooftop gardens, coworking and local retail into the historic Talat Phlu district.",
     "approach": "A central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views.",
-    "cover": "/Talat%20Phlu%20Courtyard.png",
+    "cover": "/Talat Phlu Courtyard.png",
     "gallery": [
-      "/Talat%20Phlu%20Courtyard.png"
+      "/Talat Phlu Courtyard.png"
     ]
   },
   {
@@ -67,9 +64,7 @@
     "summary": "A spatial narrative exploring constraint and agency through repetitive structures and contrasting materials.",
     "subtitle": "Spatial Constraint & Agency",
     "overview": "A group conceptual project translating the experience of industrial labor into an abstract spatial narrative.",
-    "approach": "Compressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation.",
-    "cover": "",
-    "gallery": []
+    "approach": "Compressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation."
   },
   {
     "slug": "green-connect",
@@ -81,9 +76,9 @@
     "subtitle": "Campus Life++",
     "overview": "A masterplan for KMUTT Bang Khun Thian integrating environmental education, recreation and pedestrian movement.",
     "approach": "A network of pavilions, planted roofs and public spaces provides shade and opportunities for community engagement.",
-    "cover": "/Greenconnect%20.png",
+    "cover": "/Greenconnect .png",
     "gallery": [
-      "/Greenconnect%20.png"
+      "/Greenconnect .png"
     ]
   },
   {
@@ -96,9 +91,9 @@
     "subtitle": "Contemporary Art & Cultural Center",
     "overview": "A group project beneath Rama VIII Bridge that reconnects the Thonburi riverside with surrounding communities.",
     "approach": "Exhibitions, public green areas and pedestrian routes bring contemporary art and local heritage together.",
-    "cover": "/The%20hope%20Museum.png",
+    "cover": "/The hope Museum.png",
     "gallery": [
-      "/The%20hope%20Museum.png"
+      "/The hope Museum.png"
     ]
   },
   {
@@ -106,63 +101,41 @@
     "title": "See-Klong",
     "section": "work",
     "category": "08 / Public furniture",
-    "location": "",
     "summary": "Public furniture exploration.",
     "subtitle": "Public Furniture",
-    "overview": "Public furniture project from the selected works portfolio.",
-    "approach": "",
-    "cover": "",
-    "gallery": []
+    "overview": "Public furniture project from the selected works portfolio."
   },
   {
     "slug": "computational-design",
     "title": "Computational Design",
     "section": "lab",
-    "category": "",
-    "location": "",
     "summary": "Rhino and Grasshopper explorations.",
     "subtitle": "3D Object Design",
-    "overview": "An exploration of computational design and digital geometry.",
-    "approach": "",
-    "cover": "",
-    "gallery": []
+    "overview": "An exploration of computational design and digital geometry."
   },
   {
     "slug": "ai-visualization",
     "title": "AI & Visualization",
     "section": "lab",
-    "category": "",
-    "location": "",
     "summary": "Experiments in architectural visualization and digital workflows.",
     "subtitle": "Digital Workflows",
-    "overview": "Experiments in AI-assisted architectural visualization.",
-    "approach": "",
-    "cover": "",
-    "gallery": []
+    "overview": "Experiments in AI-assisted architectural visualization."
   },
   {
     "slug": "bamboo-spiral",
     "title": "Bamboo Spiral",
     "section": "lab",
     "category": "09 / Mixed reality fabrication",
-    "location": "",
     "summary": "An exploration of mixed reality fabrication.",
     "subtitle": "Mixed Reality Fabrication",
-    "overview": "An exploration of mixed reality fabrication.",
-    "approach": "",
-    "cover": "",
-    "gallery": []
+    "overview": "An exploration of mixed reality fabrication."
   },
   {
     "slug": "visual-study",
     "title": "Visual Study",
     "section": "lab",
-    "category": "",
-    "location": "",
-    "summary": "",
     "subtitle": "Digital Exploration",
     "overview": "Selected visual experiment.",
-    "approach": "",
     "cover": "/images/260513-Flux2_00114_.png",
     "gallery": [
       "/images/260513-Flux2_00114_.png"
