@@ -37,7 +37,9 @@
     "approach": "A central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views.",
     "cover": "/Talat Phlu Courtyard.png",
     "gallery": [
-      "/Talat Phlu Courtyard.png"
+      "/Talat Phlu Courtyard.png",
+      "/images/ChatGPT Image 15 ส.ค. 2569 16_36_21.png",
+      "/images/ChatGPT Image 15 ส.ค. 2569 16_33_11.png"
     ]
   },
   {
@@ -52,7 +54,8 @@
     "approach": "Vertical pillars and buoyant units allow movement during floods; clusters and voids support shared spaces and boat access.",
     "cover": "/images/stilt-living.png",
     "gallery": [
-      "/images/stilt-living.png"
+      "/images/stilt-living.png",
+      "/images/260513-Flux2_00114_-2.png"
     ]
   },
   {
@@ -64,7 +67,12 @@
     "summary": "A spatial narrative exploring constraint and agency through repetitive structures and contrasting materials.",
     "subtitle": "Spatial Constraint & Agency",
     "overview": "A group conceptual project translating the experience of industrial labor into an abstract spatial narrative.",
-    "approach": "Compressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation."
+    "approach": "Compressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation.",
+    "cover": "/images/ChatGPT Image 15 ส.ค. 2569 22_58_25.png",
+    "gallery": [
+      "/images/ChatGPT Image 15 ส.ค. 2569 23_08_09.png",
+      "/images/ChatGPT Image 15 ส.ค. 2569 23_03_42.png"
+    ]
   },
   {
     "slug": "green-connect",
@@ -93,7 +101,9 @@
     "approach": "Exhibitions, public green areas and pedestrian routes bring contemporary art and local heritage together.",
     "cover": "/The hope Museum.png",
     "gallery": [
-      "/The hope Museum.png"
+      "/The hope Museum.png",
+      "/images/260513-Flux2_00099_.png",
+      "/images/36.png"
     ]
   },
   {
@@ -103,7 +113,8 @@
     "category": "08 / Public furniture",
     "summary": "Public furniture exploration.",
     "subtitle": "Public Furniture",
-    "overview": "Public furniture project from the selected works portfolio."
+    "overview": "Public furniture project from the selected works portfolio.",
+    "cover": "/images/exploded.png"
   },
   {
     "slug": "computational-design",
