@@ -1,0 +1,35 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: projects
+    label: Portfolio Projects
+    type: file
+    path: content/projects.json
+    format: json
+    list: true
+    fields:
+      - { name: slug, label: Project URL ID, type: string, readonly: true }
+      - { name: title, label: Project name, type: string, required: true }
+      - name: section
+        label: Section (work or lab)
+        type: string
+        readonly: true
+      - { name: category, type: string }
+      - { name: location, type: string }
+      - { name: summary, type: text }
+      - { name: subtitle, type: string }
+      - { name: overview, type: text }
+      - { name: approach, type: text }
+      - { name: cover, label: Cover image, type: image }
+      - name: gallery
+        label: Project gallery
+        type: image
+        list: true
+  - name: site
+    label: Website Cover
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: cover, label: Landing page background, type: image }

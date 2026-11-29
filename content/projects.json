@@ -1,0 +1,171 @@
+[
+  {
+    "slug": "vesscape",
+    "title": "VESSCAPE",
+    "section": "work",
+    "category": "01 / Architectural thesis · 2026",
+    "location": "Chiang Mai",
+    "summary": "Re-imagining the Mueang Kung pottery hub through open workshops, learning spaces and exhibitions inspired by traditional Nam Ton vessels. Individual thesis project.",
+    "subtitle": "The Mueang Kung Pottery Hub",
+    "overview": "The project redefines the craft center as a place of making rather than simply selling. Open workshops, exhibitions and learning spaces bring the public into contact with artisans and their knowledge.",
+    "approach": "The geometry of the traditional Nam Ton vessel informs curved enclosures and interconnected circular volumes. Clay plaster and terracotta connect the architecture to local material culture.",
+    "cover": "/Vesscape.png",
+    "gallery": [
+      "/Vesscape.png",
+      "/images/Screenshot%202026-09-16%20154845.png"
+    ]
+  },
+  {
+    "slug": "rooted-currents",
+    "title": "Rooted Currents",
+    "section": "work",
+    "category": "07 / Competition · 2025",
+    "location": "Guangzhou",
+    "summary": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.",
+    "subtitle": "Regenerative Urban Design",
+    "overview": "A group competition proposal for Changzhou Island, Guangzhou, addressing climate risk, cultural erosion and economic stagnation.",
+    "approach": "Sustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management.",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "slug": "talat-phlu",
+    "title": "Courtyard at Talat Phlu",
+    "section": "work",
+    "category": "03 / Mixed-use · 2024",
+    "location": "Bangkok",
+    "summary": "Exploring shared spaces and courtyard living within an existing urban fabric.",
+    "subtitle": "Urban Infill",
+    "overview": "A mixed-use residential proposal that introduces communal courtyards, rooftop gardens, coworking and local retail into the historic Talat Phlu district.",
+    "approach": "A central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views.",
+    "cover": "/Talat%20Phlu%20Courtyard.png",
+    "gallery": [
+      "/Talat%20Phlu%20Courtyard.png"
+    ]
+  },
+  {
+    "slug": "stilt-living",
+    "title": "Stilt Living",
+    "section": "work",
+    "category": "02 / Residential resilience · 2022",
+    "location": "Samut Prakan",
+    "summary": "Flood-adaptive housing inspired by traditional stilt houses, using vertical movement and clustered shared spaces.",
+    "subtitle": "Man on Water",
+    "overview": "Inspired by traditional stilt houses, the proposal explores housing that remains connected to everyday life as water levels change.",
+    "approach": "Vertical pillars and buoyant units allow movement during floods; clusters and voids support shared spaces and boat access.",
+    "cover": "/images/stilt-living.png",
+    "gallery": [
+      "/images/stilt-living.png"
+    ]
+  },
+  {
+    "slug": "devoid-consent",
+    "title": "Devoid Consent",
+    "section": "work",
+    "category": "04 / Conceptual architecture · 2023",
+    "location": "Thailand",
+    "summary": "A spatial narrative exploring constraint and agency through repetitive structures and contrasting materials.",
+    "subtitle": "Spatial Constraint & Agency",
+    "overview": "A group conceptual project translating the experience of industrial labor into an abstract spatial narrative.",
+    "approach": "Compressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation.",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "slug": "green-connect",
+    "title": "Green Connect",
+    "section": "work",
+    "category": "05 / Masterplan · 2023",
+    "location": "KMUTT",
+    "summary": "A campus landscape of green roofs, educational spaces and pedestrian connections.",
+    "subtitle": "Campus Life++",
+    "overview": "A masterplan for KMUTT Bang Khun Thian integrating environmental education, recreation and pedestrian movement.",
+    "approach": "A network of pavilions, planted roofs and public spaces provides shade and opportunities for community engagement.",
+    "cover": "/Greenconnect%20.png",
+    "gallery": [
+      "/Greenconnect%20.png"
+    ]
+  },
+  {
+    "slug": "hope-museum",
+    "title": "The Hope Museum",
+    "section": "work",
+    "category": "06 / Cultural architecture · 2023",
+    "location": "Bangkok",
+    "summary": "A contemporary art center reconnecting communities and the Thonburi riverside.",
+    "subtitle": "Contemporary Art & Cultural Center",
+    "overview": "A group project beneath Rama VIII Bridge that reconnects the Thonburi riverside with surrounding communities.",
+    "approach": "Exhibitions, public green areas and pedestrian routes bring contemporary art and local heritage together.",
+    "cover": "/The%20hope%20Museum.png",
+    "gallery": [
+      "/The%20hope%20Museum.png"
+    ]
+  },
+  {
+    "slug": "see-klong",
+    "title": "See-Klong",
+    "section": "work",
+    "category": "08 / Public furniture",
+    "location": "",
+    "summary": "Public furniture exploration.",
+    "subtitle": "Public Furniture",
+    "overview": "Public furniture project from the selected works portfolio.",
+    "approach": "",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "slug": "computational-design",
+    "title": "Computational Design",
+    "section": "lab",
+    "category": "",
+    "location": "",
+    "summary": "Rhino and Grasshopper explorations.",
+    "subtitle": "3D Object Design",
+    "overview": "An exploration of computational design and digital geometry.",
+    "approach": "",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "slug": "ai-visualization",
+    "title": "AI & Visualization",
+    "section": "lab",
+    "category": "",
+    "location": "",
+    "summary": "Experiments in architectural visualization and digital workflows.",
+    "subtitle": "Digital Workflows",
+    "overview": "Experiments in AI-assisted architectural visualization.",
+    "approach": "",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "slug": "bamboo-spiral",
+    "title": "Bamboo Spiral",
+    "section": "lab",
+    "category": "09 / Mixed reality fabrication",
+    "location": "",
+    "summary": "An exploration of mixed reality fabrication.",
+    "subtitle": "Mixed Reality Fabrication",
+    "overview": "An exploration of mixed reality fabrication.",
+    "approach": "",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "slug": "visual-study",
+    "title": "Visual Study",
+    "section": "lab",
+    "category": "",
+    "location": "",
+    "summary": "",
+    "subtitle": "Digital Exploration",
+    "overview": "Selected visual experiment.",
+    "approach": "",
+    "cover": "/images/260513-Flux2_00114_.png",
+    "gallery": [
+      "/images/260513-Flux2_00114_.png"
+    ]
+  }
+]
