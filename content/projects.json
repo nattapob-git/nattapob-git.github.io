@@ -56,7 +56,8 @@
     "cover": "/images/stilt-living.png",
     "gallery": [
       "/images/stilt-living.png",
-      "/images/260513-Flux2_00114_-2.png"
+      "/images/260513-Flux2_00114_-2.png",
+      "/images/floating shad-Recovered - Copy.png"
     ]
   },
   {
@@ -71,8 +72,9 @@
     "approach": "Compressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation.",
     "cover": "/images/ChatGPT Image 15 ส.ค. 2569 22_58_25.png",
     "gallery": [
-      "/images/ChatGPT Image 15 ส.ค. 2569 23_08_09.png",
-      "/images/ChatGPT Image 15 ส.ค. 2569 23_03_42.png"
+      "/images/ChatGPT Image 15 ส.ค. 2569 22_58_25.png",
+      "/images/ChatGPT Image 15 ส.ค. 2569 23_03_42.png",
+      "/images/ChatGPT Image 15 ส.ค. 2569 23_08_09.png"
     ]
   },
   {
@@ -87,7 +89,8 @@
     "approach": "A network of pavilions, planted roofs and public spaces provides shade and opportunities for community engagement.",
     "cover": "/images/Greenconnect .png",
     "gallery": [
-      "/images/Greenconnect .png"
+      "/images/Greenconnect .png",
+      "/images/Curtain Wall.png"
     ]
   },
   {
@@ -115,7 +118,12 @@
     "summary": "Public furniture exploration.",
     "subtitle": "Public Furniture",
     "overview": "Public furniture project from the selected works portfolio.",
-    "cover": "/images/exploded.png"
+    "cover": "/images/Enscape_2023-01-28-20-18-29_under1MB.webp",
+    "gallery": [
+      "/images/Enscape_2023-01-28-23-27-33_under1MB.webp",
+      "/images/exploded.png",
+      "/images/Enscape_2023-01-28-20-18-29_under1MB.webp"
+    ]
   },
   {
     "slug": "computational-design",
