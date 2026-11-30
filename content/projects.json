@@ -23,7 +23,8 @@
     "summary": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.",
     "subtitle": "Regenerative Urban Design",
     "overview": "A group competition proposal for Changzhou Island, Guangzhou, addressing climate risk, cultural erosion and economic stagnation.",
-    "approach": "Sustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management."
+    "approach": "Sustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management.",
+    "gallery": []
   },
   {
     "slug": "talat-phlu",
@@ -114,7 +115,10 @@
     "summary": "Public furniture exploration.",
     "subtitle": "Public Furniture",
     "overview": "Public furniture project from the selected works portfolio.",
-    "cover": "/images/exploded.png"
+    "cover": "/images/exploded.png",
+    "location": "",
+    "approach": "",
+    "gallery": []
   },
   {
     "slug": "computational-design",
@@ -122,7 +126,14 @@
     "section": "lab",
     "summary": "Rhino and Grasshopper explorations.",
     "subtitle": "3D Object Design",
-    "overview": "An exploration of computational design and digital geometry."
+    "overview": "An exploration of computational design and digital geometry.",
+    "cover": "/images/3D object no glare.png",
+    "gallery": [
+      "/images/3D object no glare.png"
+    ],
+    "category": "",
+    "location": "",
+    "approach": ""
   },
   {
     "slug": "ai-visualization",
@@ -130,7 +141,11 @@
     "section": "lab",
     "summary": "Experiments in architectural visualization and digital workflows.",
     "subtitle": "Digital Workflows",
-    "overview": "Experiments in AI-assisted architectural visualization."
+    "overview": "Experiments in AI-assisted architectural visualization.",
+    "category": "",
+    "location": "",
+    "approach": "",
+    "gallery": []
   },
   {
     "slug": "bamboo-spiral",
@@ -139,7 +154,10 @@
     "category": "09 / Mixed reality fabrication",
     "summary": "An exploration of mixed reality fabrication.",
     "subtitle": "Mixed Reality Fabrication",
-    "overview": "An exploration of mixed reality fabrication."
+    "overview": "An exploration of mixed reality fabrication.",
+    "location": "",
+    "approach": "",
+    "gallery": []
   },
   {
     "slug": "visual-study",
@@ -150,6 +168,10 @@
     "cover": "/images/260513-Flux2_00114_.png",
     "gallery": [
       "/images/260513-Flux2_00114_.png"
-    ]
+    ],
+    "category": "",
+    "location": "",
+    "summary": "",
+    "approach": ""
   }
 ]

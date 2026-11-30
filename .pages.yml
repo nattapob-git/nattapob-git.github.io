@@ -36,7 +36,3 @@ content:
     fields:
       - { name: cover, label: Landing page background, type: image }
 
-settings:
-  cache: true
-  content:
-    merge: true
