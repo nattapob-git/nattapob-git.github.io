@@ -35,4 +35,22 @@ content:
     format: json
     fields:
       - { name: cover, label: Landing page background, type: image }
-
+  - name: news
+    label: News & Activities
+    type: file
+    path: content/news.json
+    format: json
+    list: true
+    fields:
+      - { name: title, label: Activity title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: category, type: string }
+      - { name: location, type: string }
+      - { name: description, type: text }
+      - { name: cover, label: Cover image, type: image }
+      - name: gallery
+        label: Activity gallery
+        type: image
+        options:
+          multiple: true
+          unique: true
