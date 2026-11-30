@@ -47,10 +47,4 @@ content:
       - { name: category, type: string }
       - { name: location, type: string }
       - { name: description, type: text }
-      - { name: cover, label: Cover image, type: image }
-      - name: gallery
-        label: Activity gallery
-        type: image
-        options:
-          multiple: true
-          unique: true
+      - { name: cover, label: News image (one image), type: image }
