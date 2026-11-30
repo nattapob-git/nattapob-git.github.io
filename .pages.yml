@@ -25,7 +25,9 @@ content:
       - name: gallery
         label: Project gallery
         type: image
-        list: true
+        options:
+          multiple: true
+          unique: true
   - name: site
     label: Website Cover
     type: file
@@ -33,3 +35,8 @@ content:
     format: json
     fields:
       - { name: cover, label: Landing page background, type: image }
+
+settings:
+  cache: true
+  content:
+    merge: true
