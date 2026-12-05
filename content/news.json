@@ -4,7 +4,11 @@
     "date": "2026-07-09",
     "category": "Exhibition",
     "location": "Bangkok Art and Culture Centre, Bangkok",
-    "description": "Presented VESSCAPE at the architecture thesis exhibition, 9–12 July 2026, and contributed to the finance and sponsorship team."
+    "description": "Presented VESSCAPE at the architecture thesis exhibition, 9–12 July 2026, and contributed to the finance and sponsorship team.",
+    "slug": "teasis-architecture-thesis-exhibition-2026",
+    "gallery": [],
+    "details": "",
+    "relatedUrl": ""
   },
   {
     "title": "Designing Resilience Global — Rooted Currents",
@@ -12,13 +16,21 @@
     "category": "Competition",
     "location": "Guangzhou, China",
     "description": "Presented a collaborative regenerative urban design proposal for Changzhou Island, exploring community life, cultural heritage and ecological resilience.",
-    "cover": "/images/516538895_1152055233616210_2543854154987827761_n (1).jpg"
+    "cover": "/images/516538895_1152055233616210_2543854154987827761_n (1).jpg",
+    "slug": "designing-resilience-global-rooted-currents",
+    "gallery": [],
+    "details": "",
+    "relatedUrl": ""
   },
   {
     "title": "Ranong / Ngao Field Workshop",
     "date": "2024-09-16",
     "category": "Workshop",
     "location": "Ranong, Thailand",
-    "description": "Participated in an architecture field workshop in Ranong and Ngao, 16–28 September 2024."
+    "description": "Participated in an architecture field workshop in Ranong and Ngao, 16–28 September 2024.",
+    "slug": "ranong-ngao-field-workshop",
+    "gallery": [],
+    "details": "",
+    "relatedUrl": ""
   }
 ]

@@ -48,3 +48,12 @@ content:
       - { name: location, type: string }
       - { name: description, type: text }
       - { name: cover, label: News image (one image), type: image }
+      - { name: slug, label: Activity URL ID (optional, keep stable), type: string }
+      - { name: details, label: Full activity story, type: text }
+      - name: gallery
+        label: Activity detail photos
+        type: image
+        options:
+          multiple: true
+          unique: true
+      - { name: relatedUrl, label: Related link, type: string }
