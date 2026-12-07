@@ -93,3 +93,8 @@ body>footer.portfolio-footer{display:block;padding-top:36px;padding-bottom:24px}
 .site-footer-col a:hover{text-decoration:underline}
 .footer-copyright{max-width:1040px;margin:36px auto 0;color:var(--muted);font-size:11px}
 @media(max-width:650px){.detail-view .project-credits{margin-top:32px}.credit-grid{grid-template-columns:1fr;gap:8px}.project-ending-nav{grid-template-columns:1fr;margin-top:40px;gap:12px}.next-project-card{padding:16px;gap:14px}.next-project-copy{min-height:100px}.next-project-label{font-size:15px}.site-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}
+
+/* Project introduction precedes images, with a compact editorial reading gap. */
+.detail-view .detail-heading + .detail-copy{margin:0 auto clamp(32px,4vw,56px);padding:28px 0 0;border-top:1px solid var(--rule);border-bottom:0}
+.detail-view .detail-heading + .detail-copy p:last-child{margin-bottom:0}
+@media(max-width:650px){.detail-view .detail-heading + .detail-copy{margin-bottom:28px;padding-top:22px}}
