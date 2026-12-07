@@ -22,6 +22,28 @@ content:
       - { name: overview, type: text }
       - { name: approach, type: text }
       - { name: cover, label: Cover image, type: image }
+      - name: projectHeader
+        label: Project Header — First Screen
+        description: Optional overrides for the project detail introduction. Leave blank to use the existing project information. The portfolio listing stays unchanged.
+        type: object
+        fields:
+          - { name: image, label: Header cover (optional), type: image }
+          - { name: title, label: Header title, type: string }
+          - { name: subtitle, label: Header subtitle, type: string }
+          - { name: description, label: Header description, type: text }
+          - { name: location, label: Header location, type: string }
+          - { name: year, label: Header year, type: string }
+          - { name: program, label: Header program, type: string }
+          - name: imagePosition
+            label: Cover vertical alignment
+            type: select
+            options:
+              values: [center, top, bottom]
+          - name: imageFit
+            label: Cover image fit
+            type: select
+            options:
+              values: [cover, contain]
       - name: gallery
         label: Project gallery
         type: image
