@@ -35,18 +35,19 @@
       },
       {
         "photos": [
-          "/images/02_KMUTT_RootedCurrents_PPT_020_300KB.webp",
-          "/images/05_KMUTT_RootedCurrents_PPT_019_300KB.webp"
+          "/images/05_KMUTT_RootedCurrents_PPT_019_300KB.webp",
+          "/images/02_KMUTT_RootedCurrents_PPT_020_300KB.webp"
         ],
-        "_block": "photo2"
+        "_block": "slideshow"
       },
       {
         "photos": [
           "/images/03_KMUTT_RootedCurrents_PPT_025_300KB.webp",
           "/images/06_KMUTT_RootedCurrents_PPT_037_300KB.webp",
-          "/images/07_KMUTT_RootedCurrents_PPT_031_300KB.webp"
+          "/images/07_KMUTT_RootedCurrents_PPT_031_300KB.webp",
+          "/images/04_KMUTT_RootedCurrents_PPT_028_300KB.webp"
         ],
-        "_block": "photo3"
+        "_block": "slideshow"
       }
     ]
   },
