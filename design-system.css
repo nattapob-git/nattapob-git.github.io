@@ -67,3 +67,29 @@ body.fade-gallery-open{overflow:hidden}
 .fade-gallery:hover .fade-arrow,.fade-gallery:focus-within .fade-arrow{background:rgba(247,247,243,.95)}
 }
 @media(prefers-reduced-motion:reduce){.project-layout .fade-gallery .layout-slide-stage figure.is-active{transition:none}}
+
+/* Project information and editorial next-project navigation */
+.detail-view .project-credits{max-width:1040px;margin:56px auto 0;padding:28px 0 0;border-top:1px solid var(--rule)}
+.project-credits h2{font-size:19px;font-weight:600;letter-spacing:-.02em;margin:0 0 20px}
+.credit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.credit-column{margin:0;min-width:0}
+.credit-item{padding:10px 0;border-bottom:1px solid #dcdcd6}
+.credit-item dt{font-size:12px;color:var(--muted)}
+.credit-item dd{font-size:14px;line-height:1.55;margin:3px 0 0;white-space:pre-line;overflow-wrap:anywhere}
+.project-ending-nav{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,5fr);gap:24px;align-items:end;max-width:1040px;margin:80px auto 20px}
+.ending-all{font-size:13px;padding-bottom:10px}
+.next-project-card{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:#eeeee9;padding:24px;align-items:stretch;min-width:0}
+.next-project-copy{display:flex;flex-direction:column;justify-content:space-between;min-height:120px}
+.next-project-label{font-size:18px;font-weight:600}
+.next-project-name{text-align:right}
+.next-project-name h3{font-size:clamp(18px,2.3vw,28px);font-weight:500;line-height:1.15;margin:0 0 6px}
+.next-project-name p{font-size:12px;color:var(--muted);margin:0}
+.next-project-card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.next-project-card:hover .next-project-name h3,.ending-all:hover{text-decoration:underline;text-underline-offset:4px}
+body>footer.portfolio-footer{display:block;padding-top:36px;padding-bottom:24px}
+.site-footer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;max-width:1040px;margin:0 auto}
+.site-footer-col{display:flex;flex-direction:column;align-items:flex-start;gap:4px;font-size:13px;overflow-wrap:anywhere}
+.footer-label{color:var(--muted);font-size:12px;margin-bottom:5px}
+.site-footer-col a:hover{text-decoration:underline}
+.footer-copyright{max-width:1040px;margin:36px auto 0;color:var(--muted);font-size:11px}
+@media(max-width:650px){.detail-view .project-credits{margin-top:32px}.credit-grid{grid-template-columns:1fr;gap:8px}.project-ending-nav{grid-template-columns:1fr;margin-top:40px;gap:12px}.next-project-card{padding:16px;gap:14px}.next-project-copy{min-height:100px}.next-project-label{font-size:15px}.site-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}

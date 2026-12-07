@@ -72,13 +72,42 @@ content:
             fields:
               - { name: url, label: YouTube or Vimeo video URL, type: string }
               - { name: caption, label: Caption, type: string }
+      - name: credits
+        label: Info & Credit
+        type: object
+        fields:
+          - { name: year, label: Year, type: string }
+          - { name: program, label: Program, type: string }
+          - { name: client, label: Client, type: string }
+          - { name: area, label: Area, type: string }
+          - { name: status, label: Project status, type: string }
+          - { name: role, label: My role, type: text }
+          - { name: team, label: Team members, type: text }
+          - { name: advisor, label: Advisor, type: text }
+          - { name: collaborator, label: Collaborators, type: text }
+          - { name: engineer, label: Engineer, type: text }
+          - { name: contractor, label: Contractor, type: text }
+          - { name: photography, label: Photography, type: text }
+          - { name: awards, label: Awards, type: text }
+          - { name: publications, label: Publications, type: text }
+      - { name: nextProject, label: Next project URL ID (optional), type: string }
   - name: site
-    label: Website Cover
+    label: Website Cover & Footer
     type: file
     path: content/site.json
     format: json
     fields:
       - { name: cover, label: Landing page background, type: image }
+      - name: footer
+        label: Website Footer
+        type: object
+        fields:
+          - { name: location, label: Location, type: string }
+          - { name: email, label: Public email, type: string }
+          - { name: phone, label: Public phone (optional), type: string }
+          - { name: instagram, label: Instagram URL, type: string }
+          - { name: linkedin, label: LinkedIn URL, type: string }
+          - { name: behance, label: Behance URL, type: string }
   - name: news
     label: News & Activities
     type: file
