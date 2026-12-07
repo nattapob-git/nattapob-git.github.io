@@ -27,15 +27,24 @@
     "approach": "Sustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management.",
     "cover": "/images/01_T07_Upscale_Using_Model_simple_00019__300KB.webp",
     "gallery": [
-      "/images/Screenshot 2026-11-30 235827.png",
-      "/images/01_T07_Upscale_Using_Model_simple_00019__300KB.webp",
-      "/images/05_KMUTT_RootedCurrents_PPT_019_300KB.webp",
-      "/images/02_KMUTT_RootedCurrents_PPT_020_300KB.webp",
-      "/images/03_KMUTT_RootedCurrents_PPT_025_300KB.webp",
-      "/images/04_KMUTT_RootedCurrents_PPT_028_300KB.webp",
-      "/images/06_KMUTT_RootedCurrents_PPT_037_300KB.webp",
-      "/images/07_KMUTT_RootedCurrents_PPT_031_300KB.webp",
-      "/images/architecture_300KB.webp"
+      "/images/Screenshot 2026-11-30 235827.png"
+    ],
+    "layoutBlocks": [
+      {
+        "photos": [
+          "/images/02_KMUTT_RootedCurrents_PPT_020_300KB.webp",
+          "/images/05_KMUTT_RootedCurrents_PPT_019_300KB.webp"
+        ],
+        "_block": "photo2"
+      },
+      {
+        "photos": [
+          "/images/03_KMUTT_RootedCurrents_PPT_025_300KB.webp",
+          "/images/06_KMUTT_RootedCurrents_PPT_037_300KB.webp",
+          "/images/07_KMUTT_RootedCurrents_PPT_031_300KB.webp"
+        ],
+        "_block": "photo3"
+      }
     ]
   },
   {
