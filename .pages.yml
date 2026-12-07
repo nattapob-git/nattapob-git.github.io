@@ -28,6 +28,50 @@ content:
         options:
           multiple: true
           unique: true
+      - name: layoutBlocks
+        label: Project Layout — Add Template
+        description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+        type: block
+        list: true
+        blocks:
+          - name: photo1
+            label: Photo 1 Column
+            fields:
+              - name: photos
+                label: Photos
+                type: image
+                options: { multiple: true, unique: true }
+          - name: photo2
+            label: Photo 2 Columns
+            fields:
+              - name: photos
+                label: Photos
+                type: image
+                options: { multiple: true, unique: true }
+          - name: photo3
+            label: Photo 3 Columns
+            fields:
+              - name: photos
+                label: Photos
+                type: image
+                options: { multiple: true, unique: true }
+          - name: text
+            label: Text Editor
+            fields:
+              - { name: heading, label: Heading, type: string }
+              - { name: body, label: Paragraphs, type: text }
+          - name: slideshow
+            label: Gallery Slideshow
+            fields:
+              - name: photos
+                label: Slides
+                type: image
+                options: { multiple: true, unique: true }
+          - name: video
+            label: Video Embed
+            fields:
+              - { name: url, label: YouTube or Vimeo video URL, type: string }
+              - { name: caption, label: Caption, type: string }
   - name: site
     label: Website Cover
     type: file
