@@ -13,7 +13,11 @@
     "gallery": [
       "/images/Vesscape.png",
       "/images/Screenshot 2026-09-16 154845.png"
-    ]
+    ],
+    "credits": {
+      "year": "2025-2026",
+      "advisor": "Igor pantic "
+    }
   },
   {
     "slug": "rooted-currents",
