@@ -144,10 +144,14 @@
     "subtitle": "Public Furniture",
     "overview": "Public furniture project from the selected works portfolio.",
     "cover": "/images/Enscape_2023-01-28-20-18-29_under1MB.webp",
-    "gallery": [
-      "/images/Enscape_2023-01-28-23-27-33_under1MB.webp",
-      "/images/exploded.png",
-      "/images/Enscape_2023-01-28-20-18-29_under1MB.webp"
+    "layoutBlocks": [
+      {
+        "photos": [
+          "/images/Enscape_2023-01-28-23-27-33_under1MB.webp",
+          "/images/exploded.png"
+        ],
+        "_block": "photo2"
+      }
     ]
   },
   {
