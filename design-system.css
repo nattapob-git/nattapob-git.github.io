@@ -148,7 +148,8 @@ body main .detail-view{padding-top:0}
 .detail-view .project-long-description p:last-child{margin-bottom:0}
 @media(max-width:650px){.detail-view .project-long-description h2{margin-bottom:18px}.detail-view .project-long-description p{font-size:16px;line-height:1.7}}
 
-/* Right-aligned editorial description, generous separation from project images. */
-.detail-view .project-long-description{width:min(100%,1040px);max-width:1040px;margin:0 0 clamp(80px,9vw,144px) auto;text-align:left}
-@media(min-width:901px){.detail-view .project-long-description{width:min(1040px,calc((100vw - 2 * var(--site-gutter)) * .58));margin-left:auto;margin-right:calc((100% - (100vw - 2 * var(--site-gutter)))/2)}}
+/* Align project description with the left edge of the masthead, not the centered gallery. */
+.detail-view .project-long-description{width:min(100%,1040px);max-width:1040px;margin:0 auto clamp(80px,9vw,144px) 0;text-align:left}
+.detail-view .project-long-description h2,.detail-view .project-long-description p{text-align:left;margin-left:0;margin-right:auto}
+@media(min-width:901px){.detail-view .project-long-description{width:min(1040px,calc((100vw - 2 * var(--site-gutter)) * .58));margin-left:calc((100% - (100vw - 2 * var(--site-gutter)))/2);margin-right:auto}}
 @media(max-width:650px){.detail-view .project-long-description{width:100%;margin:0 0 56px}}
