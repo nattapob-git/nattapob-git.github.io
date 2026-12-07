@@ -113,3 +113,7 @@ body>footer.portfolio-footer{display:block;padding-top:36px;padding-bottom:24px}
 .detail-view .project-approach{max-width:880px;margin:0 auto clamp(32px,4vw,56px);padding:0;border:0;display:block}
 .detail-view .project-approach p{margin:8px 0 0}
 @media(max-width:650px){.project-intro-grid{grid-template-columns:1fr;gap:16px}.project-intro-title h1{font-size:clamp(40px,10vw,64px)}.project-intro-description p{margin:0;font-size:16px}.project-intro-cover{height:clamp(160px,52vw,270px)}.project-intro-facts{gap:12px 20px;margin-top:24px}.project-share{margin-left:auto}}
+
+/* Project masthead begins directly below navigation. */
+.detail-view > .back-link:first-child{display:none}
+body main .detail-view{padding-top:0}
