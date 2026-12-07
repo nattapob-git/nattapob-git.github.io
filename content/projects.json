@@ -48,6 +48,21 @@
           "/images/04_KMUTT_RootedCurrents_PPT_028_300KB.webp"
         ],
         "_block": "slideshow"
+      },
+      {
+        "photos": [
+          "/images/01_T07_Upscale_Using_Model_simple_00019__300KB.webp"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/architecture_300KB.webp"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "_block": "photo1"
       }
     ]
   },
