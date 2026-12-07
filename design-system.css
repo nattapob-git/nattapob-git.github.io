@@ -51,3 +51,19 @@
 body.fade-gallery-open{overflow:hidden}
 @media(max-width:650px){.project-layout .fade-gallery{aspect-ratio:4/3}.fade-gallery .fade-dots{gap:3px;padding:5px 8px;max-width:59%}.fade-gallery .fade-dot{width:14px;height:14px;flex-basis:14px}.fade-gallery .fade-dot:after{width:6px;height:6px}}
 @media(prefers-reduced-motion:reduce){.project-layout .fade-gallery .layout-slide-stage figure{transition:none}}
+
+/* Bright crossfade: retain fully opaque outgoing slide below incoming image. */
+.project-layout .fade-gallery{background:var(--page-bg,#f7f7f3)}
+.project-layout .fade-gallery .layout-slide-stage figure{opacity:0;z-index:0;transition:none}
+.project-layout .fade-gallery .layout-slide-stage figure.is-underlay{opacity:1;z-index:1;transition:none}
+.project-layout .fade-gallery .layout-slide-stage figure.is-active{opacity:1;z-index:2;transition:opacity .8s ease-in-out}
+.project-layout .fade-gallery:fullscreen,.project-layout .fade-gallery.fade-expanded{background:var(--page-bg,#f7f7f3)}
+.fade-gallery .fade-arrow{background:rgba(247,247,243,.42);box-shadow:none;transition:background .2s ease}
+.fade-gallery .fade-dots,.fade-gallery .fade-full,.fade-gallery .fade-pause{transition:opacity .2s ease,visibility .2s}
+@media(hover:hover) and (pointer:fine){
+.fade-gallery:not(:hover):not(:focus-within):not(:fullscreen):not(.fade-expanded) .fade-dots,
+.fade-gallery:not(:hover):not(:focus-within):not(:fullscreen):not(.fade-expanded) .fade-full,
+.fade-gallery:not(:hover):not(:focus-within):not(:fullscreen):not(.fade-expanded) .fade-pause{opacity:0;visibility:hidden;pointer-events:none}
+.fade-gallery:hover .fade-arrow,.fade-gallery:focus-within .fade-arrow{background:rgba(247,247,243,.95)}
+}
+@media(prefers-reduced-motion:reduce){.project-layout .fade-gallery .layout-slide-stage figure.is-active{transition:none}}
