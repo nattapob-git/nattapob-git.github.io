@@ -189,3 +189,7 @@ body main .detail-view{padding-top:0}
 .project-intro-immersive .project-share{color:#fff}
 @media(max-width:900px){.project-intro-immersive .project-intro-grid{grid-template-columns:1fr;gap:16px}.project-intro-immersive .project-intro-facts{justify-content:flex-start}.detail-view .project-intro-immersive .project-intro-cover{height:clamp(360px,72svh,720px)}.project-intro-immersive .project-intro-title h1{font-size:clamp(32px,6vw,52px)}}
 @media(max-width:650px){.project-intro-immersive .project-intro-panel{padding:20px var(--site-gutter)}.project-intro-immersive .project-intro-facts{gap:7px}.project-intro-immersive .project-intro-facts>span{font-size:12px;padding:7px 10px}.project-intro-immersive .project-intro-cover:after{background:linear-gradient(to top,#000b,transparent 75%)}}
+
+/* Light editorial typography for project descriptions only. */
+.detail-view .project-long-description,.detail-view .project-long-description p,.detail-view .project-long-description h2{font-family:"Helvetica Neue","HelveticaNeue-Light","Helvetica Neue Light",Helvetica,"Arial",sans-serif;font-weight:300;}
+.detail-view .project-long-description h2{font-weight:400}
