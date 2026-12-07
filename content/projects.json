@@ -7,15 +7,11 @@
     "location": "Chiang Mai",
     "summary": "Re-imagining the Mueang Kung pottery hub through open workshops, learning spaces and exhibitions inspired by traditional Nam Ton vessels. Individual thesis project.",
     "subtitle": "The Mueang Kung Pottery Hub",
-    "overview": "The project redefines the craft center as a place of making rather than simply selling. Open workshops, exhibitions and learning spaces bring the public into contact with artisans and their knowledge.",
     "projectDescription": {
-      "heading": "Project Description",
-      "body": "The geometry of the traditional Nam Ton vessel informs curved enclosures and interconnected circular volumes. Clay plaster and terracotta connect the architecture to local material culture."
+      "body": "Re-imagining the Mueang Kung pottery hub through open workshops, learning spaces and exhibitions inspired by traditional Nam Ton vessels. Individual thesis project.\n\nThe geometry of the traditional Nam Ton vessel informs curved enclosures and interconnected circular volumes. Clay plaster and terracotta connect the architecture to local material culture."
     },
     "cover": "/images/Vesscape.png",
-    "projectHeader": {
-      "description": "Re-imagining the Mueang Kung pottery hub through open workshops, learning spaces and exhibitions inspired by traditional Nam Ton vessels. Individual thesis project."
-    },
+    "projectHeader": {},
     "gallery": [
       "/images/Vesscape.png",
       "/images/Screenshot 2026-09-16 154845.png"
@@ -33,10 +29,8 @@
     "location": "Guangzhou",
     "summary": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.",
     "subtitle": "Regenerative Urban Design",
-    "overview": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.",
     "projectDescription": {
-      "heading": "Project Description",
-      "body": "Sustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management."
+      "body": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.\n\nSustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management."
     },
     "cover": "/images/01_T07_Upscale_Using_Model_simple_00019__300KB.webp",
     "layoutBlocks": [
@@ -87,10 +81,8 @@
     "location": "Bangkok",
     "summary": "Exploring shared spaces and courtyard living within an existing urban fabric.",
     "subtitle": "Urban Infill",
-    "overview": "A mixed-use residential proposal that introduces communal courtyards, rooftop gardens, coworking and local retail into the historic Talat Phlu district.",
     "projectDescription": {
-      "heading": "Project Description",
-      "body": "A central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views."
+      "body": "A mixed-use residential proposal that introduces communal courtyards, rooftop gardens, coworking and local retail into the historic Talat Phlu district.\n\nA central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views."
     },
     "cover": "/images/Talat Phlu Courtyard.png",
     "gallery": [
@@ -107,10 +99,8 @@
     "location": "Samut Prakan",
     "summary": "Flood-adaptive housing inspired by traditional stilt houses, using vertical movement and clustered shared spaces.",
     "subtitle": "Man on Water",
-    "overview": "Inspired by traditional stilt houses, the proposal explores housing that remains connected to everyday life as water levels change.",
     "projectDescription": {
-      "heading": "Project Description",
-      "body": "Vertical pillars and buoyant units allow movement during floods; clusters and voids support shared spaces and boat access."
+      "body": "Inspired by traditional stilt houses, the proposal explores housing that remains connected to everyday life as water levels change.\n\nVertical pillars and buoyant units allow movement during floods; clusters and voids support shared spaces and boat access."
     },
     "cover": "/images/stilt-living.png",
     "gallery": [
@@ -127,10 +117,8 @@
     "location": "Thailand",
     "summary": "A spatial narrative exploring constraint and agency through repetitive structures and contrasting materials.",
     "subtitle": "Spatial Constraint & Agency",
-    "overview": "A group conceptual project translating the experience of industrial labor into an abstract spatial narrative.",
     "projectDescription": {
-      "heading": "Project Description",
-      "body": "Compressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation."
+      "body": "A group conceptual project translating the experience of industrial labor into an abstract spatial narrative.\n\nCompressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation."
     },
     "cover": "/images/ChatGPT Image 15 ส.ค. 2569 22_58_25.png",
     "gallery": [
@@ -147,10 +135,8 @@
     "location": "KMUTT",
     "summary": "A campus landscape of green roofs, educational spaces and pedestrian connections.",
     "subtitle": "Campus Life++",
-    "overview": "A masterplan for KMUTT Bang Khun Thian integrating environmental education, recreation and pedestrian movement.",
     "projectDescription": {
-      "heading": "Project Description",
-      "body": "A network of pavilions, planted roofs and public spaces provides shade and opportunities for community engagement."
+      "body": "A masterplan for KMUTT Bang Khun Thian integrating environmental education, recreation and pedestrian movement.\n\nA network of pavilions, planted roofs and public spaces provides shade and opportunities for community engagement."
     },
     "cover": "/images/Greenconnect .png",
     "gallery": [
@@ -166,10 +152,8 @@
     "location": "Bangkok",
     "summary": "A contemporary art center reconnecting communities and the Thonburi riverside.",
     "subtitle": "Contemporary Art & Cultural Center",
-    "overview": "A group project beneath Rama VIII Bridge that reconnects the Thonburi riverside with surrounding communities.",
     "projectDescription": {
-      "heading": "Project Description",
-      "body": "The suggested initiative involves a thorough design proposal with the goal of creating the Community Cultural and Contemporary Art Center. This envisioned center is strategically positioned on the right bank of the Chao Phraya River, in close proximity to the renowned Rama VIII Bridge. The design seeks to seamlessly blend into the picturesque surroundings, offering a vibrant space dedicated to promoting community involvement, showcasing contemporary art, and functioning as a central hub for cultural expression and interaction."
+      "body": "A group project beneath Rama VIII Bridge that reconnects the Thonburi riverside with surrounding communities.\n\nThe suggested initiative involves a thorough design proposal with the goal of creating the Community Cultural and Contemporary Art Center. This envisioned center is strategically positioned on the right bank of the Chao Phraya River, in close proximity to the renowned Rama VIII Bridge. The design seeks to seamlessly blend into the picturesque surroundings, offering a vibrant space dedicated to promoting community involvement, showcasing contemporary art, and functioning as a central hub for cultural expression and interaction."
     },
     "cover": "/images/The hope Museum.png",
     "gallery": [
@@ -185,7 +169,6 @@
     "category": "08 / Public furniture",
     "summary": "Public furniture exploration.",
     "subtitle": "Public Furniture",
-    "overview": "Public furniture project from the selected works portfolio.",
     "cover": "/images/Enscape_2023-01-28-20-18-29_under1MB.webp",
     "layoutBlocks": [
       {
@@ -201,7 +184,10 @@
         ],
         "_block": "photo2"
       }
-    ]
+    ],
+    "projectDescription": {
+      "body": "Public furniture project from the selected works portfolio."
+    }
   },
   {
     "slug": "computational-design",
@@ -209,11 +195,13 @@
     "section": "lab",
     "summary": "Rhino and Grasshopper explorations.",
     "subtitle": "3D Object Design",
-    "overview": "An exploration of computational design and digital geometry.",
     "cover": "/images/3D object no glare.png",
     "gallery": [
       "/images/3D object no glare.png"
-    ]
+    ],
+    "projectDescription": {
+      "body": "An exploration of computational design and digital geometry."
+    }
   },
   {
     "slug": "ai-visualization",
@@ -221,7 +209,9 @@
     "section": "lab",
     "summary": "Experiments in architectural visualization and digital workflows.",
     "subtitle": "Digital Workflows",
-    "overview": "Experiments in AI-assisted architectural visualization."
+    "projectDescription": {
+      "body": "Experiments in AI-assisted architectural visualization."
+    }
   },
   {
     "slug": "bamboo-spiral",
@@ -230,17 +220,21 @@
     "category": "09 / Mixed reality fabrication",
     "summary": "An exploration of mixed reality fabrication.",
     "subtitle": "Mixed Reality Fabrication",
-    "overview": "An exploration of mixed reality fabrication."
+    "projectDescription": {
+      "body": "An exploration of mixed reality fabrication."
+    }
   },
   {
     "slug": "visual-study",
     "title": "Visual Study",
     "section": "lab",
     "subtitle": "Digital Exploration",
-    "overview": "Selected visual experiment.",
     "cover": "/images/260513-Flux2_00114_.png",
     "gallery": [
       "/images/260513-Flux2_00114_.png"
-    ]
+    ],
+    "projectDescription": {
+      "body": "Selected visual experiment."
+    }
   }
 ]

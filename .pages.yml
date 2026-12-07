@@ -9,50 +9,43 @@ content:
     format: json
     list: true
     fields:
-      - { name: slug, label: Project URL ID, type: string, readonly: true }
-      - { name: title, label: Project name, type: string, required: true }
-      - name: section
-        label: Section (work or lab)
-        type: string
-        readonly: true
-      - { name: category, label: Project category / listing metadata, type: string }
-      - { name: location, type: string }
-      - { name: summary, label: Short description for Home, type: text }
-      - { name: subtitle, label: Project subtitle, type: string }
-      - { name: overview, label: Default project description, type: text }
-      - name: projectDescription
-        label: Project Description (below header)
-        description: Optional long-form text above the project images. Separate paragraphs with a blank line.
-        type: object
-        fields:
-          - { name: heading, label: Description heading, type: string }
-          - { name: body, label: Project description, type: text }
-      - { name: cover, label: Project thumbnail / default cover, type: image }
+      - { name: title, label: "01 · Project name", type: string, required: true }
+      - { name: subtitle, label: Subtitle (above project name), type: string }
+      - { name: location, label: Location (on cover and credits), type: string }
+      - { name: category, label: Category and year (listing), type: string }
+      - { name: cover, label: "02 · Thumbnail / default cover", type: image }
       - name: projectHeader
-        label: Project Header — Image & Description
-        description: Optional separate header cover and description. Title, subtitle, location, year and program use the main project fields and Info & Credit.
+        label: Cover settings (optional)
+        description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
         type: object
         fields:
-          - { name: image, label: Header cover (optional), type: image }
-          - { name: description, label: Header description, type: text }
+          - { name: image, label: Separate hero image, type: image }
           - name: imagePosition
-            label: Cover vertical alignment
+            label: Crop alignment
             type: select
             options:
               values: [center, top, bottom]
           - name: imageFit
-            label: Cover image fit
+            label: Image fit
             type: select
             options:
               values: [cover, contain]
+      - name: projectDescription
+        label: "03 · Project description"
+        description: All text below the hero. Leave a blank line between paragraphs.
+        type: object
+        fields:
+          - { name: heading, label: Custom heading (optional), type: string }
+          - { name: body, label: Full project text, type: text }
+      - { name: summary, label: Short summary (Home project card only), type: text }
       - name: gallery
-        label: Default gallery (only used when no layout templates are added)
+        label: Default photos (used only without templates)
         type: image
         options:
           multiple: true
           unique: true
       - name: layoutBlocks
-        label: Project Layout — Add Template (recommended)
+        label: "04 · Project images — Add Template"
         description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
         type: block
         list: true
@@ -96,7 +89,7 @@ content:
               - { name: url, label: YouTube or Vimeo video URL, type: string }
               - { name: caption, label: Caption, type: string }
       - name: credits
-        label: Info & Credit
+        label: "05 · Info & Credit"
         type: object
         fields:
           - { name: year, label: Year, type: string }
@@ -113,7 +106,9 @@ content:
           - { name: photography, label: Photography, type: text }
           - { name: awards, label: Awards, type: text }
           - { name: publications, label: Publications, type: text }
-      - { name: nextProject, label: Next project URL ID (optional), type: string }
+      - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+      - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+      - { name: section, label: Website section (system), type: string, readonly: true }
   - name: site
     label: Website Cover & Footer
     type: file
