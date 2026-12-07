@@ -193,3 +193,8 @@ body main .detail-view{padding-top:0}
 /* Light editorial typography for project descriptions only. */
 .detail-view .project-long-description,.detail-view .project-long-description p,.detail-view .project-long-description h2{font-family:"Helvetica Neue","HelveticaNeue-Light","Helvetica Neue Light",Helvetica,"Arial",sans-serif;font-weight:300;}
 .detail-view .project-long-description h2{font-weight:400}
+
+/* Remove redundant breadcrumb and fill remaining viewport beneath navigation. */
+.project-intro .project-breadcrumb{display:none}
+.detail-view .project-intro-immersive .project-intro-cover{height:clamp(340px,calc(100svh - var(--project-header-height,76px)),1100px)}
+@media(max-width:900px){.detail-view .project-intro-immersive .project-intro-cover{height:clamp(360px,calc(100svh - var(--project-header-height,110px)),900px)}}
