@@ -140,3 +140,10 @@ body main .detail-view{padding-top:0}
 .project-intro-panel{padding-top:22px;padding-bottom:20px}
 .project-intro-facts{margin-top:20px}
 }
+
+/* Long-form project description, editorial typography */
+.detail-view .project-long-description{display:block;width:100%;max-width:1040px;margin:0 auto clamp(36px,5vw,72px);padding:0;border:0}
+.detail-view .project-long-description h2{font-size:clamp(18px,1.7vw,26px);font-weight:600;letter-spacing:0;line-height:1.4;margin:0 0 26px}
+.detail-view .project-long-description p{font-size:clamp(17px,1.55vw,24px);font-weight:400;line-height:1.6;letter-spacing:-.015em;color:#444;max-width:65ch;white-space:pre-line;margin:0 0 1.4em}
+.detail-view .project-long-description p:last-child{margin-bottom:0}
+@media(max-width:650px){.detail-view .project-long-description h2{margin-bottom:18px}.detail-view .project-long-description p{font-size:16px;line-height:1.7}}

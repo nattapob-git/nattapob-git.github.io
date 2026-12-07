@@ -8,7 +8,6 @@
     "summary": "Re-imagining the Mueang Kung pottery hub through open workshops, learning spaces and exhibitions inspired by traditional Nam Ton vessels. Individual thesis project.",
     "subtitle": "The Mueang Kung Pottery Hub",
     "overview": "The project redefines the craft center as a place of making rather than simply selling. Open workshops, exhibitions and learning spaces bring the public into contact with artisans and their knowledge.",
-    "approach": "The geometry of the traditional Nam Ton vessel informs curved enclosures and interconnected circular volumes. Clay plaster and terracotta connect the architecture to local material culture.",
     "cover": "/images/Vesscape.png",
     "projectHeader": {
       "description": "Re-imagining the Mueang Kung pottery hub through open workshops, learning spaces and exhibitions inspired by traditional Nam Ton vessels. Individual thesis project."
@@ -20,6 +19,10 @@
     "credits": {
       "year": "2025-2026",
       "advisor": "Igor pantic "
+    },
+    "projectDescription": {
+      "heading": "Project Description",
+      "body": "The geometry of the traditional Nam Ton vessel informs curved enclosures and interconnected circular volumes. Clay plaster and terracotta connect the architecture to local material culture."
     }
   },
   {
@@ -31,7 +34,6 @@
     "summary": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.",
     "subtitle": "Regenerative Urban Design",
     "overview": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.",
-    "approach": "Sustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management.",
     "cover": "/images/01_T07_Upscale_Using_Model_simple_00019__300KB.webp",
     "layoutBlocks": [
       {
@@ -71,7 +73,11 @@
       {
         "_block": "photo1"
       }
-    ]
+    ],
+    "projectDescription": {
+      "heading": "Project Description",
+      "body": "Sustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management."
+    }
   },
   {
     "slug": "talat-phlu",
@@ -82,13 +88,16 @@
     "summary": "Exploring shared spaces and courtyard living within an existing urban fabric.",
     "subtitle": "Urban Infill",
     "overview": "A mixed-use residential proposal that introduces communal courtyards, rooftop gardens, coworking and local retail into the historic Talat Phlu district.",
-    "approach": "A central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views.",
     "cover": "/images/Talat Phlu Courtyard.png",
     "gallery": [
       "/images/Talat Phlu Courtyard.png",
       "/images/ChatGPT Image 15 ส.ค. 2569 16_36_21.png",
       "/images/ChatGPT Image 15 ส.ค. 2569 16_33_11.png"
-    ]
+    ],
+    "projectDescription": {
+      "heading": "Project Description",
+      "body": "A central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views."
+    }
   },
   {
     "slug": "stilt-living",
@@ -99,13 +108,16 @@
     "summary": "Flood-adaptive housing inspired by traditional stilt houses, using vertical movement and clustered shared spaces.",
     "subtitle": "Man on Water",
     "overview": "Inspired by traditional stilt houses, the proposal explores housing that remains connected to everyday life as water levels change.",
-    "approach": "Vertical pillars and buoyant units allow movement during floods; clusters and voids support shared spaces and boat access.",
     "cover": "/images/stilt-living.png",
     "gallery": [
       "/images/stilt-living.png",
       "/images/260513-Flux2_00114_-2.png",
       "/images/floating shad-Recovered - Copy.png"
-    ]
+    ],
+    "projectDescription": {
+      "heading": "Project Description",
+      "body": "Vertical pillars and buoyant units allow movement during floods; clusters and voids support shared spaces and boat access."
+    }
   },
   {
     "slug": "devoid-consent",
@@ -116,13 +128,16 @@
     "summary": "A spatial narrative exploring constraint and agency through repetitive structures and contrasting materials.",
     "subtitle": "Spatial Constraint & Agency",
     "overview": "A group conceptual project translating the experience of industrial labor into an abstract spatial narrative.",
-    "approach": "Compressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation.",
     "cover": "/images/ChatGPT Image 15 ส.ค. 2569 22_58_25.png",
     "gallery": [
       "/images/ChatGPT Image 15 ส.ค. 2569 22_58_25.png",
       "/images/ChatGPT Image 15 ส.ค. 2569 23_03_42.png",
       "/images/ChatGPT Image 15 ส.ค. 2569 23_08_09.png"
-    ]
+    ],
+    "projectDescription": {
+      "heading": "Project Description",
+      "body": "Compressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation."
+    }
   },
   {
     "slug": "green-connect",
@@ -133,12 +148,15 @@
     "summary": "A campus landscape of green roofs, educational spaces and pedestrian connections.",
     "subtitle": "Campus Life++",
     "overview": "A masterplan for KMUTT Bang Khun Thian integrating environmental education, recreation and pedestrian movement.",
-    "approach": "A network of pavilions, planted roofs and public spaces provides shade and opportunities for community engagement.",
     "cover": "/images/Greenconnect .png",
     "gallery": [
       "/images/Greenconnect .png",
       "/images/Curtain Wall.png"
-    ]
+    ],
+    "projectDescription": {
+      "heading": "Project Description",
+      "body": "A network of pavilions, planted roofs and public spaces provides shade and opportunities for community engagement."
+    }
   },
   {
     "slug": "hope-museum",
@@ -149,13 +167,16 @@
     "summary": "A contemporary art center reconnecting communities and the Thonburi riverside.",
     "subtitle": "Contemporary Art & Cultural Center",
     "overview": "A group project beneath Rama VIII Bridge that reconnects the Thonburi riverside with surrounding communities.",
-    "approach": "Exhibitions, public green areas and pedestrian routes bring contemporary art and local heritage together.",
     "cover": "/images/The hope Museum.png",
     "gallery": [
       "/images/The hope Museum.png",
       "/images/260513-Flux2_00099_.png",
       "/images/36.png"
-    ]
+    ],
+    "projectDescription": {
+      "heading": "Project Description",
+      "body": "Exhibitions, public green areas and pedestrian routes bring contemporary art and local heritage together."
+    }
   },
   {
     "slug": "see-klong",

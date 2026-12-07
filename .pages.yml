@@ -20,7 +20,13 @@ content:
       - { name: summary, label: Short description for Home, type: text }
       - { name: subtitle, label: Project subtitle, type: string }
       - { name: overview, label: Default project description, type: text }
-      - { name: approach, label: Design approach (below header), type: text }
+      - name: projectDescription
+        label: Project Description (below header)
+        description: Optional long-form text above the project images. Separate paragraphs with a blank line.
+        type: object
+        fields:
+          - { name: heading, label: Description heading, type: string }
+          - { name: body, label: Project description, type: text }
       - { name: cover, label: Project thumbnail / default cover, type: image }
       - name: projectHeader
         label: Project Header — Image & Description
