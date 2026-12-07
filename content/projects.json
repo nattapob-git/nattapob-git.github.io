@@ -147,6 +147,12 @@
     "layoutBlocks": [
       {
         "photos": [
+          "/images/Enscape_2023-01-28-20-18-29_under1MB.webp"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
           "/images/Enscape_2023-01-28-23-27-33_under1MB.webp",
           "/images/exploded.png"
         ],
