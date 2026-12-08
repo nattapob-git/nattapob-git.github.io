@@ -1,0 +1,27 @@
+{
+  "title": "See-Klong",
+  "subtitle": "Public Furniture",
+  "category": "08 / Public furniture",
+  "cover": "/images/Enscape_2023-01-28-20-18-29_under1MB.webp",
+  "projectDescription": {
+    "body": "Public furniture project from the selected works portfolio."
+  },
+  "summary": "Public furniture exploration.",
+  "layoutBlocks": [
+    {
+      "photos": [
+        "/images/Enscape_2023-01-28-20-18-29_under1MB.webp"
+      ],
+      "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/Enscape_2023-01-28-23-27-33_under1MB.webp",
+        "/images/exploded.png"
+      ],
+      "_block": "photo2"
+    }
+  ],
+  "slug": "see-klong",
+  "section": "work"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Visual Study",
+  "subtitle": "Digital Exploration",
+  "cover": "/images/260513-Flux2_00114_.png",
+  "projectDescription": {
+    "body": "Selected visual experiment."
+  },
+  "gallery": [
+    "/images/260513-Flux2_00114_.png"
+  ],
+  "slug": "visual-study",
+  "section": "lab"
+}

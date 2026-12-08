@@ -39,3 +39,10 @@ for page in out.rglob("*.html"):
 assert (out / "index.html").exists()
 assert count > 0
 print(f"Versioned {count} local CSS/JS references across {len(list(out.rglob('*.html')))} pages.")
+
+# Regenerate legacy aggregate for older cached clients from the canonical project files.
+import json
+order = json.loads((out / "content/project-order.json").read_text(encoding="utf-8"))
+projects = [json.loads((out / "content/projects" / (slug + ".json")).read_text(encoding="utf-8")) for slug in order]
+assert [project["slug"] for project in projects] == order
+(out / "content/projects.json").write_text(json.dumps(projects, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

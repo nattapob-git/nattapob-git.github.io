@@ -1,0 +1,44 @@
+{
+  "title": "Green Connect",
+  "subtitle": "Campus Life++",
+  "location": "KMUTT",
+  "category": "05 / Masterplan · 2023",
+  "cover": "/images/Greenconnect .png",
+  "projectDescription": {
+    "body": "“Green Connect,” aims to design a multifaceted educational and recreational space that not only serves as a visitor attraction but more importantly, functions as a dynamic educational resource for Student and communities. Focusing on public engagement and education about the environment and sustainability, this project will encompass a series of roof and program These components will synergistically offer an immersive experience in understanding and appreciating diverse ecosystems and cultural landscapes."
+  },
+  "summary": "A campus landscape of green roofs, educational spaces and pedestrian connections.",
+  "gallery": [
+    "/images/Greenconnect .png"
+  ],
+  "layoutBlocks": [
+    {
+      "photos": [
+        "/images/T07_Upscale_Using_Model_simple_00024_.webp"
+      ],
+      "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/T07_Upscale_Using_Model_simple_00027_.webp",
+        "/images/T07_Upscale_Using_Model_simple_00028_.webp"
+      ],
+      "_block": "slideshow"
+    },
+    {
+      "photos": [
+        "/images/T07_Upscale_Using_Model_simple_00026_-1.webp",
+        "/images/T07_Upscale_Using_Model_simple_00025_.webp"
+      ],
+      "_block": "slideshow"
+    },
+    {
+      "photos": [
+        "/images/Curtain Wall.png"
+      ],
+      "_block": "photo1"
+    }
+  ],
+  "slug": "green-connect",
+  "section": "work"
+}

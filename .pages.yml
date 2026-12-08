@@ -2,113 +2,1298 @@ media:
   input: images
   output: /images
 content:
-  - name: projects
-    label: Portfolio Projects
-    type: file
-    path: content/projects.json
-    format: json
-    list: true
-    fields:
-      - { name: title, label: "01 · Project name", type: string, required: true }
-      - { name: subtitle, label: Subtitle (above project name), type: string }
-      - { name: location, label: Location (on cover and credits), type: string }
-      - { name: category, label: Category and year (listing), type: string }
-      - { name: cover, label: "02 · Thumbnail / default cover", type: image }
-      - name: projectHeader
-        label: Cover settings (optional)
-        description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
-        type: object
+  - name: work-projects
+    label: Work — Projects
+    type: group
+    items:
+      - name: project-vesscape
+        label: "VESSCAPE"
+        type: file
+        path: content/projects/vesscape.json
+        format: json
+        operations: false
         fields:
-          - { name: image, label: Separate hero image, type: image }
-          - name: imagePosition
-            label: Crop alignment
-            type: select
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
             options:
-              values: [center, top, bottom]
-          - name: imageFit
-            label: Image fit
-            type: select
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-rooted-currents
+        label: "Rooted Currents"
+        type: file
+        path: content/projects/rooted-currents.json
+        format: json
+        operations: false
+        fields:
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
             options:
-              values: [cover, contain]
-      - name: projectDescription
-        label: "03 · Project description"
-        description: All text below the hero. Leave a blank line between paragraphs.
-        type: object
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-talat-phlu
+        label: "Courtyard at Talat Phlu"
+        type: file
+        path: content/projects/talat-phlu.json
+        format: json
+        operations: false
         fields:
-          - { name: heading, label: Custom heading (optional), type: string }
-          - { name: body, label: Full project text, type: text }
-      - { name: summary, label: Short summary (Home project card only), type: text }
-      - name: gallery
-        label: Default photos (used only without templates)
-        type: image
-        options:
-          multiple: true
-          unique: true
-      - name: layoutBlocks
-        label: "04 · Project images — Add Template"
-        description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
-        type: block
-        list: true
-        blocks:
-          - name: photo1
-            label: Photo 1 Column
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
             fields:
-              - name: photos
-                label: Photos
-                type: image
-                options: { multiple: true, unique: true }
-          - name: photo2
-            label: Photo 2 Columns
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
             fields:
-              - name: photos
-                label: Photos
-                type: image
-                options: { multiple: true, unique: true }
-          - name: photo3
-            label: Photo 3 Columns
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
             fields:
-              - name: photos
-                label: Photos
-                type: image
-                options: { multiple: true, unique: true }
-          - name: text
-            label: Text Editor
-            fields:
-              - { name: heading, label: Heading, type: string }
-              - { name: body, label: Paragraphs, type: text }
-          - name: slideshow
-            label: Gallery Slideshow
-            fields:
-              - name: photos
-                label: Slides
-                type: image
-                options: { multiple: true, unique: true }
-          - name: video
-            label: Video Embed
-            fields:
-              - { name: url, label: YouTube or Vimeo video URL, type: string }
-              - { name: caption, label: Caption, type: string }
-      - name: credits
-        label: "05 · Info & Credit"
-        type: object
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-stilt-living
+        label: "Stilt Living"
+        type: file
+        path: content/projects/stilt-living.json
+        format: json
+        operations: false
         fields:
-          - { name: year, label: Year, type: string }
-          - { name: program, label: Program, type: string }
-          - { name: client, label: Client, type: string }
-          - { name: area, label: Area, type: string }
-          - { name: status, label: Project status, type: string }
-          - { name: role, label: My role, type: text }
-          - { name: team, label: Team members, type: text }
-          - { name: advisor, label: Advisor, type: text }
-          - { name: collaborator, label: Collaborators, type: text }
-          - { name: engineer, label: Engineer, type: text }
-          - { name: contractor, label: Contractor, type: text }
-          - { name: photography, label: Photography, type: text }
-          - { name: awards, label: Awards, type: text }
-          - { name: publications, label: Publications, type: text }
-      - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
-      - { name: slug, label: Project URL ID (system), type: string, readonly: true }
-      - { name: section, label: Website section (system), type: string, readonly: true }
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-devoid-consent
+        label: "Devoid Consent"
+        type: file
+        path: content/projects/devoid-consent.json
+        format: json
+        operations: false
+        fields:
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-green-connect
+        label: "Green Connect"
+        type: file
+        path: content/projects/green-connect.json
+        format: json
+        operations: false
+        fields:
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-hope-museum
+        label: "The Hope Museum"
+        type: file
+        path: content/projects/hope-museum.json
+        format: json
+        operations: false
+        fields:
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-see-klong
+        label: "See-Klong"
+        type: file
+        path: content/projects/see-klong.json
+        format: json
+        operations: false
+        fields:
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+  - name: lab-projects
+    label: Digital Lab — Projects
+    type: group
+    items:
+      - name: project-computational-design
+        label: "Computational Design"
+        type: file
+        path: content/projects/computational-design.json
+        format: json
+        operations: false
+        fields:
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-ai-visualization
+        label: "AI & Visualization"
+        type: file
+        path: content/projects/ai-visualization.json
+        format: json
+        operations: false
+        fields:
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-bamboo-spiral
+        label: "Bamboo Spiral"
+        type: file
+        path: content/projects/bamboo-spiral.json
+        format: json
+        operations: false
+        fields:
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
+      - name: project-visual-study
+        label: "Visual Study"
+        type: file
+        path: content/projects/visual-study.json
+        format: json
+        operations: false
+        fields:
+          - { name: title, label: "01 · Project name", type: string, required: true }
+          - { name: subtitle, label: Subtitle (above project name), type: string }
+          - { name: location, label: Location (on cover and credits), type: string }
+          - { name: category, label: Category and year (listing), type: string }
+          - { name: cover, label: "02 · Thumbnail / default cover", type: image }
+          - name: projectHeader
+            label: Cover settings (optional)
+            description: Use only to choose a different hero image or adjust its crop. Otherwise the thumbnail is used.
+            type: object
+            fields:
+              - { name: image, label: Separate hero image, type: image }
+              - name: imagePosition
+                label: Crop alignment
+                type: select
+                options:
+                  values: [center, top, bottom]
+              - name: imageFit
+                label: Image fit
+                type: select
+                options:
+                  values: [cover, contain]
+          - name: projectDescription
+            label: "03 · Project description"
+            description: All text below the hero. Leave a blank line between paragraphs.
+            type: object
+            fields:
+              - { name: heading, label: Custom heading (optional), type: string }
+              - { name: body, label: Full project text, type: text }
+          - { name: summary, label: Short summary (Home project card only), type: text }
+          - name: gallery
+            label: Default photos (used only without templates)
+            type: image
+            options:
+              multiple: true
+              unique: true
+          - name: layoutBlocks
+            label: "04 · Project images — Add Template"
+            description: Optional. Add and reorder templates to replace the default project gallery. Existing cover remains in the project listing.
+            type: block
+            list: true
+            blocks:
+              - name: photo1
+                label: Photo 1 Column
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo2
+                label: Photo 2 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: photo3
+                label: Photo 3 Columns
+                fields:
+                  - name: photos
+                    label: Photos
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: text
+                label: Text Editor
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Paragraphs, type: text }
+              - name: slideshow
+                label: Gallery Slideshow
+                fields:
+                  - name: photos
+                    label: Slides
+                    type: image
+                    options: { multiple: true, unique: true }
+              - name: video
+                label: Video Embed
+                fields:
+                  - { name: url, label: YouTube or Vimeo video URL, type: string }
+                  - { name: caption, label: Caption, type: string }
+          - name: credits
+            label: "05 · Info & Credit"
+            type: object
+            fields:
+              - { name: year, label: Year, type: string }
+              - { name: program, label: Program, type: string }
+              - { name: client, label: Client, type: string }
+              - { name: area, label: Area, type: string }
+              - { name: status, label: Project status, type: string }
+              - { name: role, label: My role, type: text }
+              - { name: team, label: Team members, type: text }
+              - { name: advisor, label: Advisor, type: text }
+              - { name: collaborator, label: Collaborators, type: text }
+              - { name: engineer, label: Engineer, type: text }
+              - { name: contractor, label: Contractor, type: text }
+              - { name: photography, label: Photography, type: text }
+              - { name: awards, label: Awards, type: text }
+              - { name: publications, label: Publications, type: text }
+          - { name: nextProject, label: "06 · Next project ID (optional; automatic if blank)", type: string }
+          - { name: slug, label: Project URL ID (system), type: string, readonly: true }
+          - { name: section, label: Website section (system), type: string, readonly: true }
   - name: site
     label: Website Cover & Footer
     type: file
