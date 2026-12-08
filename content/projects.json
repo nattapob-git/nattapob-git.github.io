@@ -185,6 +185,18 @@
           "/images/architecture_corridor_web.webp"
         ],
         "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/facade_00034_web.webp"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/facade_00035_web.webp"
+        ],
+        "_block": "photo1"
       }
     ],
     "slug": "devoid-consent",
