@@ -255,6 +255,18 @@
           "/images/architecture_daylight_web.webp"
         ],
         "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/architecture_exterior_web-1.webp"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/architecture_interior_web.webp"
+        ],
+        "_block": "photo1"
       }
     ],
     "slug": "hope-museum",
