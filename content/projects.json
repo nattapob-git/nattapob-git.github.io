@@ -143,6 +143,18 @@
           "/images/section 21.png"
         ],
         "_block": "slideshow"
+      },
+      {
+        "photos": [
+          "/images/F4.png"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/Groundfloor.png"
+        ],
+        "_block": "photo1"
       }
     ],
     "slug": "talat-phlu",
