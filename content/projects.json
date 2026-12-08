@@ -121,6 +121,23 @@
       "/images/ChatGPT Image 15 ส.ค. 2569 16_36_21.png",
       "/images/ChatGPT Image 15 ส.ค. 2569 16_33_11.png"
     ],
+    "layoutBlocks": [
+      {
+        "photos": [
+          "/images/elevation 41pdf.png",
+          "/images/elevation1.png",
+          "/images/elevation 32pdf.png"
+        ],
+        "_block": "slideshow"
+      },
+      {
+        "photos": [
+          "/images/section1.png",
+          "/images/section 21.png"
+        ],
+        "_block": "slideshow"
+      }
+    ],
     "slug": "talat-phlu",
     "section": "work"
   },
