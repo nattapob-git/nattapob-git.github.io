@@ -179,6 +179,14 @@
       "/images/ChatGPT Image 15 ส.ค. 2569 23_03_42.png",
       "/images/ChatGPT Image 15 ส.ค. 2569 23_08_09.png"
     ],
+    "layoutBlocks": [
+      {
+        "photos": [
+          "/images/architecture_corridor_web.webp"
+        ],
+        "_block": "photo1"
+      }
+    ],
     "slug": "devoid-consent",
     "section": "work"
   },
