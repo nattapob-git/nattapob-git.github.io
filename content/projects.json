@@ -267,6 +267,12 @@
           "/images/architecture_interior_web.webp"
         ],
         "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/architecture_staircase_web.webp"
+        ],
+        "_block": "photo1"
       }
     ],
     "slug": "hope-museum",
