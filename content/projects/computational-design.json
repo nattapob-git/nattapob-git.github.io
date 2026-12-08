@@ -15,6 +15,12 @@
         "/images/Screenshot 2026-12-08 142804.png"
       ],
       "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/3D object no glare.png"
+      ],
+      "_block": "photo1"
     }
   ],
   "slug": "computational-design",
