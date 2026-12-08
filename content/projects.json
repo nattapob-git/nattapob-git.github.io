@@ -155,6 +155,12 @@
           "/images/Groundfloor.png"
         ],
         "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/UNIT PLAN.png"
+        ],
+        "_block": "photo1"
       }
     ],
     "slug": "talat-phlu",
