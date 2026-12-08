@@ -126,14 +126,6 @@
       "/images/stilt-living.png",
       "/images/260513-Flux2_00114_-2.png"
     ],
-    "layoutBlocks": [
-      {
-        "photos": [
-          "/images/floating shad-Recovered - Copy.png"
-        ],
-        "_block": "slideshow"
-      }
-    ],
     "slug": "stilt-living",
     "section": "work"
   },
@@ -249,6 +241,14 @@
     "summary": "Rhino and Grasshopper explorations.",
     "gallery": [
       "/images/3D object no glare.png"
+    ],
+    "layoutBlocks": [
+      {
+        "photos": [
+          "/images/Screenshot 2026-12-08 142804.png"
+        ],
+        "_block": "photo1"
+      }
     ],
     "slug": "computational-design",
     "section": "lab"
