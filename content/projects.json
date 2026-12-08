@@ -153,6 +153,12 @@
           "/images/Section 12.png"
         ],
         "_block": "slideshow"
+      },
+      {
+        "photos": [
+          "/images/260513-Flux2_00134_.png"
+        ],
+        "_block": "photo1"
       }
     ],
     "slug": "stilt-living",
