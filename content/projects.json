@@ -122,11 +122,19 @@
       "body": "Inspired by traditional stilt houses, the proposal explores housing that remains connected to everyday life as water levels change.\n\nVertical pillars and buoyant units allow movement during floods; clusters and voids support shared spaces and boat access."
     },
     "summary": "Flood-adaptive housing inspired by traditional stilt houses, using vertical movement and clustered shared spaces.",
-    "gallery": [
-      "/images/stilt-living.png",
-      "/images/260513-Flux2_00114_-2.png"
-    ],
     "layoutBlocks": [
+      {
+        "photos": [
+          "/images/260513-Flux2_00114_-1.png"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/stilt-living.png"
+        ],
+        "_block": "photo1"
+      },
       {
         "photos": [
           "/images/Section 123.png",
