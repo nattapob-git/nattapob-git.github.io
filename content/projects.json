@@ -116,12 +116,19 @@
       "body": "A mixed-use residential proposal that introduces communal courtyards, rooftop gardens, coworking and local retail into the historic Talat Phlu district.\n\nA central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views."
     },
     "summary": "Exploring shared spaces and courtyard living within an existing urban fabric.",
-    "gallery": [
-      "/images/Talat Phlu Courtyard.png",
-      "/images/ChatGPT Image 15 ส.ค. 2569 16_36_21.png",
-      "/images/ChatGPT Image 15 ส.ค. 2569 16_33_11.png"
-    ],
     "layoutBlocks": [
+      {
+        "photos": [
+          "/images/Talat Phlu Courtyard.png"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/ChatGPT Image 15 ส.ค. 2569 16_36_21.png"
+        ],
+        "_block": "photo1"
+      },
       {
         "photos": [
           "/images/elevation 41pdf.png",
