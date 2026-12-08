@@ -255,8 +255,7 @@
     },
     "summary": "A campus landscape of green roofs, educational spaces and pedestrian connections.",
     "gallery": [
-      "/images/Greenconnect .png",
-      "/images/Curtain Wall.png"
+      "/images/Greenconnect .png"
     ],
     "layoutBlocks": [
       {
@@ -278,6 +277,12 @@
           "/images/T07_Upscale_Using_Model_simple_00025_.webp"
         ],
         "_block": "slideshow"
+      },
+      {
+        "photos": [
+          "/images/Curtain Wall.png"
+        ],
+        "_block": "photo1"
       }
     ],
     "slug": "green-connect",
