@@ -24,6 +24,12 @@
       },
       {
         "photos": [
+          "/images/set 4_30 - Photo.png"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
           "/images/Exhibition inside.webp"
         ],
         "_block": "photo1"
@@ -31,6 +37,12 @@
       {
         "photos": [
           "/images/exterior 2.webp"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/Craft room -1.png"
         ],
         "_block": "photo1"
       }
@@ -213,10 +225,25 @@
       "body": "A group project beneath Rama VIII Bridge that reconnects the Thonburi riverside with surrounding communities.\n\nThe suggested initiative involves a thorough design proposal with the goal of creating the Community Cultural and Contemporary Art Center. This envisioned center is strategically positioned on the right bank of the Chao Phraya River, in close proximity to the renowned Rama VIII Bridge. The design seeks to seamlessly blend into the picturesque surroundings, offering a vibrant space dedicated to promoting community involvement, showcasing contemporary art, and functioning as a central hub for cultural expression and interaction."
     },
     "summary": "A contemporary art center reconnecting communities and the Thonburi riverside.",
-    "gallery": [
-      "/images/The hope Museum.png",
-      "/images/260513-Flux2_00099_.png",
-      "/images/36.png"
+    "layoutBlocks": [
+      {
+        "photos": [
+          "/images/The hope Museum.png"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/260513-Flux2_00099_.png"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/36.png"
+        ],
+        "_block": "photo1"
+      }
     ],
     "slug": "hope-museum",
     "section": "work"
