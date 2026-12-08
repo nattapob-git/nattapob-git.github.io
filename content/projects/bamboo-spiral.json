@@ -2,10 +2,44 @@
   "title": "Bamboo Spiral",
   "subtitle": "Mixed Reality Fabrication",
   "category": "09 / Mixed reality fabrication",
+  "cover": "/images/ChatGPT Image 15 ส.ค. 2569 22_42_11.png",
   "projectDescription": {
     "body": "An exploration of mixed reality fabrication."
   },
   "summary": "An exploration of mixed reality fabrication.",
+  "layoutBlocks": [
+    {
+      "photos": [
+        "/images/IMG_7872_web.webp",
+        "/images/T07_Upscale_Using_Model_simple_00026__web.webp"
+      ],
+      "_block": "photo2"
+    },
+    {
+      "photos": [
+        "/images/IMG_1354.PNG"
+      ],
+      "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/ChatGPT Image 15 ส.ค. 2569 22_30_25.png"
+      ],
+      "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/ChatGPT Image 15 ส.ค. 2569 22_37_03.png"
+      ],
+      "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/ChatGPT Image 15 ส.ค. 2569 22_42_11.png"
+      ],
+      "_block": "photo1"
+    }
+  ],
   "slug": "bamboo-spiral",
   "section": "lab"
 }
