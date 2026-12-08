@@ -126,6 +126,15 @@
       "/images/stilt-living.png",
       "/images/260513-Flux2_00114_-2.png"
     ],
+    "layoutBlocks": [
+      {
+        "photos": [
+          "/images/Section flote 1.png",
+          "/images/Section flote 2.png"
+        ],
+        "_block": "slideshow"
+      }
+    ],
     "slug": "stilt-living",
     "section": "work"
   },
