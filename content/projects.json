@@ -45,6 +45,20 @@
           "/images/Craft room -1.png"
         ],
         "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/detail plan1_80_001.jpg"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/roof plan [Converted] [Recovered].png",
+          "/images/ground floor plan.png",
+          "/images/Secound floor plan.png"
+        ],
+        "_block": "slideshow"
       }
     ],
     "credits": {
