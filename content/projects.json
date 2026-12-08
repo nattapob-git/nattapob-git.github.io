@@ -140,6 +140,28 @@
       "/images/Greenconnect .png",
       "/images/Curtain Wall.png"
     ],
+    "layoutBlocks": [
+      {
+        "photos": [
+          "/images/T07_Upscale_Using_Model_simple_00024_.webp"
+        ],
+        "_block": "photo1"
+      },
+      {
+        "photos": [
+          "/images/T07_Upscale_Using_Model_simple_00025_.webp",
+          "/images/T07_Upscale_Using_Model_simple_00026_-1.webp"
+        ],
+        "_block": "photo2"
+      },
+      {
+        "photos": [
+          "/images/T07_Upscale_Using_Model_simple_00027_.webp",
+          "/images/T07_Upscale_Using_Model_simple_00028_.webp"
+        ],
+        "_block": "photo2"
+      }
+    ],
     "slug": "green-connect",
     "section": "work"
   },
