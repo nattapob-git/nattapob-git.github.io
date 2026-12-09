@@ -22,5 +22,11 @@
     "slug": "hope-museum",
     "image": "/images/The hope Museum.png",
     "video": ""
+  },
+  {
+    "title": "Stilt Living",
+    "slug": "stilt-living",
+    "image": "/images/stilt-living.png",
+    "video": ""
   }
 ]
