@@ -5,7 +5,13 @@
     "category": "Exhibition",
     "location": "Bangkok Art and Culture Centre, Bangkok",
     "description": "Presented VESSCAPE at the architecture thesis exhibition, 9–12 July 2026, and contributed to the finance and sponsorship team.",
-    "slug": "teasis-architecture-thesis-exhibition-2026"
+    "cover": "/images/733156857_1449581917196872_2515323032004795053_n.jpg",
+    "slug": "teasis-architecture-thesis-exhibition-2026",
+    "gallery": [
+      "/images/IMG_9601.jpg",
+      "/images/IMG_9414.jpg",
+      "/images/IMG_9548.jpg"
+    ]
   },
   {
     "title": "Designing Resilience Global — Rooted Currents",
