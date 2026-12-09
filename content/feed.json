@@ -1,0 +1,26 @@
+[
+  {
+    "title": "VESSCAPE",
+    "slug": "vesscape",
+    "image": "/images/Vesscape.png",
+    "video": ""
+  },
+  {
+    "title": "Courtyard at Talat Phlu",
+    "slug": "talat-phlu",
+    "image": "/images/Talat Phlu Courtyard.png",
+    "video": ""
+  },
+  {
+    "title": "Green Connect",
+    "slug": "green-connect",
+    "image": "/images/Greenconnect .png",
+    "video": ""
+  },
+  {
+    "title": "The Hope Museum",
+    "slug": "hope-museum",
+    "image": "/images/The hope Museum.png",
+    "video": ""
+  }
+]

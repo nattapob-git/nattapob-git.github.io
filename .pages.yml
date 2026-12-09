@@ -2,6 +2,22 @@ media:
   input: images
   output: /images
 content:
+  - name: home-slideshow
+    label: Home Slideshow
+    type: file
+    path: content/feed.json
+    format: json
+    list: true
+    fields:
+      - { name: title, label: Slide title, type: string, required: true }
+      - name: slug
+        label: Link to project
+        type: select
+        required: true
+        options:
+          values: [vesscape, rooted-currents, talat-phlu, stilt-living, devoid-consent, green-connect, hope-museum, see-klong, computational-design, bamboo-spiral]
+      - { name: image, label: Cover image / video poster, type: image, required: true }
+      - { name: video, label: "Optional video file (MP4 or WebM)", type: file, description: "Leave blank for an image-only slide. Upload a video from Media." }
   - name: work-projects
     label: Work — Projects
     type: group
