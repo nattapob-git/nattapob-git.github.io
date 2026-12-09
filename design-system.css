@@ -63,7 +63,6 @@ body.fade-gallery-open{overflow:hidden}
 .fade-gallery .fade-dots,.fade-gallery .fade-full,.fade-gallery .fade-pause{transition:opacity .2s ease,visibility .2s}
 @media(hover:hover) and (pointer:fine){
 .fade-gallery:not(:hover):not(:focus-within):not(:fullscreen):not(.fade-expanded) .fade-dots,
-.fade-gallery:not(:hover):not(:focus-within):not(:fullscreen):not(.fade-expanded) .fade-full,
 .fade-gallery:not(:hover):not(:focus-within):not(:fullscreen):not(.fade-expanded) .fade-pause{opacity:0;visibility:hidden;pointer-events:none}
 .fade-gallery:hover .fade-arrow,.fade-gallery:focus-within .fade-arrow{background:rgba(247,247,243,.95)}
 }
@@ -201,3 +200,8 @@ body>header{border-bottom:1px solid #d5d5d0}
 .project-intro .project-breadcrumb{display:flex}
 .detail-view .project-intro-immersive .project-intro-cover{height:clamp(340px,calc(100svh - var(--project-header-height,76px) - 64px),1000px)}
 @media(max-width:900px){.detail-view .project-intro-immersive .project-intro-cover{height:clamp(360px,72svh,720px)}}
+
+/* Shared up-right icon for action links and image controls. */
+.site-up-right{display:inline-block;vertical-align:-.08em;width:.85em;height:.85em;background-color:currentColor;-webkit-mask:var(--site-up-right-mask) center/contain no-repeat;mask:var(--site-up-right-mask) center/contain no-repeat;--site-up-right-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 19 19 5M7 5h12v12' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.fade-gallery .fade-full{min-width:44px;min-height:44px}
+.fade-gallery .fade-full .site-up-right{width:46%;height:46%}
