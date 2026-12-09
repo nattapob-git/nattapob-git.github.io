@@ -409,16 +409,6 @@
     "section": "lab"
   },
   {
-    "title": "AI & Visualization",
-    "subtitle": "Digital Workflows",
-    "projectDescription": {
-      "body": "Experiments in AI-assisted architectural visualization."
-    },
-    "summary": "Experiments in architectural visualization and digital workflows.",
-    "slug": "ai-visualization",
-    "section": "lab"
-  },
-  {
     "title": "Bamboo Spiral",
     "subtitle": "Mixed Reality Fabrication",
     "category": "09 / Mixed reality fabrication",
@@ -427,19 +417,6 @@
     },
     "summary": "An exploration of mixed reality fabrication.",
     "slug": "bamboo-spiral",
-    "section": "lab"
-  },
-  {
-    "title": "Visual Study",
-    "subtitle": "Digital Exploration",
-    "cover": "/images/260513-Flux2_00114_.png",
-    "projectDescription": {
-      "body": "Selected visual experiment."
-    },
-    "gallery": [
-      "/images/260513-Flux2_00114_.png"
-    ],
-    "slug": "visual-study",
     "section": "lab"
   }
 ]
