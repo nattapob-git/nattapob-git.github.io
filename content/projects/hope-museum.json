@@ -3,7 +3,7 @@
   "subtitle": "Contemporary Art & Cultural Center",
   "location": "Bangkok",
   "category": "06 / Cultural architecture · 2023",
-  "cover": "/images/The hope Museum.png",
+  "cover": "/images/projects/hope-museum/The hope Museum.png",
   "projectDescription": {
     "body": "A group project beneath Rama VIII Bridge that reconnects the Thonburi riverside with surrounding communities.\n\nThe suggested initiative involves a thorough design proposal with the goal of creating the Community Cultural and Contemporary Art Center. This envisioned center is strategically positioned on the right bank of the Chao Phraya River, in close proximity to the renowned Rama VIII Bridge. The design seeks to seamlessly blend into the picturesque surroundings, offering a vibrant space dedicated to promoting community involvement, showcasing contemporary art, and functioning as a central hub for cultural expression and interaction."
   },
@@ -11,43 +11,43 @@
   "layoutBlocks": [
     {
       "photos": [
-        "/images/The hope Museum.png"
+        "/images/projects/hope-museum/The hope Museum.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/260513-Flux2_00099_.png"
+        "/images/projects/hope-museum/260513-Flux2_00099_.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/36.png"
+        "/images/projects/hope-museum/36.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/architecture_daylight_web.webp"
+        "/images/projects/hope-museum/architecture_daylight_web.webp"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/architecture_exterior_web-1.webp"
+        "/images/projects/hope-museum/architecture_exterior_web-1.webp"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/architecture_interior_web.webp"
+        "/images/projects/hope-museum/architecture_interior_web.webp"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/architecture_staircase_web.webp"
+        "/images/projects/hope-museum/architecture_staircase_web.webp"
       ],
       "_block": "photo1"
     }

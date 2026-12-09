@@ -3,7 +3,7 @@
   "subtitle": "Urban Infill",
   "location": "Bangkok",
   "category": "03 / Mixed-use · 2024",
-  "cover": "/images/Talat Phlu Courtyard.png",
+  "cover": "/images/projects/talat-phlu/Talat Phlu Courtyard.png",
   "projectDescription": {
     "body": "A mixed-use residential proposal that introduces communal courtyards, rooftop gardens, coworking and local retail into the historic Talat Phlu district.\n\nA central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views."
   },
@@ -11,46 +11,46 @@
   "layoutBlocks": [
     {
       "photos": [
-        "/images/Talat Phlu Courtyard.png"
+        "/images/projects/talat-phlu/Talat Phlu Courtyard.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/ChatGPT Image 15 ส.ค. 2569 16_36_21.png"
+        "/images/projects/talat-phlu/ChatGPT Image 15 ส.ค. 2569 16_36_21.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/elevation 41pdf.png",
-        "/images/elevation1.png",
-        "/images/elevation 32pdf.png"
+        "/images/projects/talat-phlu/elevation 41pdf.png",
+        "/images/projects/talat-phlu/elevation1.png",
+        "/images/projects/talat-phlu/elevation 32pdf.png"
       ],
       "_block": "slideshow"
     },
     {
       "photos": [
-        "/images/section1.png",
-        "/images/section 21.png"
+        "/images/projects/talat-phlu/section1.png",
+        "/images/projects/talat-phlu/section 21.png"
       ],
       "_block": "slideshow"
     },
     {
       "photos": [
-        "/images/F4.png"
+        "/images/projects/talat-phlu/F4.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/Groundfloor.png"
+        "/images/projects/talat-phlu/Groundfloor.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/UNIT PLAN.png"
+        "/images/projects/talat-phlu/UNIT PLAN.png"
       ],
       "_block": "photo1"
     }

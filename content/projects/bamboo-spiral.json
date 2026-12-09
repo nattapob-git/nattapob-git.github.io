@@ -2,7 +2,7 @@
   "title": "Bamboo Spiral",
   "subtitle": "Mixed Reality Fabrication",
   "category": "09 / Mixed reality fabrication",
-  "cover": "/images/ChatGPT Image 15 ส.ค. 2569 22_42_11.png",
+  "cover": "/images/projects/bamboo-spiral/ChatGPT Image 15 ส.ค. 2569 22_42_11.png",
   "projectDescription": {
     "body": "An exploration of mixed reality fabrication."
   },
@@ -10,32 +10,32 @@
   "layoutBlocks": [
     {
       "photos": [
-        "/images/IMG_7872_web.webp",
-        "/images/T07_Upscale_Using_Model_simple_00026__web.webp"
+        "/images/projects/bamboo-spiral/IMG_7872_web.webp",
+        "/images/projects/bamboo-spiral/T07_Upscale_Using_Model_simple_00026__web.webp"
       ],
       "_block": "photo2"
     },
     {
       "photos": [
-        "/images/IMG_1354.PNG"
+        "/images/projects/bamboo-spiral/IMG_1354.PNG"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/ChatGPT Image 15 ส.ค. 2569 22_30_25.png"
+        "/images/projects/bamboo-spiral/ChatGPT Image 15 ส.ค. 2569 22_30_25.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/ChatGPT Image 15 ส.ค. 2569 22_37_03.png"
+        "/images/projects/bamboo-spiral/ChatGPT Image 15 ส.ค. 2569 22_37_03.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/ChatGPT Image 15 ส.ค. 2569 22_42_11.png"
+        "/images/projects/bamboo-spiral/ChatGPT Image 15 ส.ค. 2569 22_42_11.png"
       ],
       "_block": "photo1"
     }

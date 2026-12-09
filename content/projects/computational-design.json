@@ -1,24 +1,24 @@
 {
   "title": "Computational Design",
   "subtitle": "3D Object Design",
-  "cover": "/images/3D object no glare.png",
+  "cover": "/images/projects/computational-design/3D object no glare.png",
   "projectDescription": {
     "body": "An exploration of computational design and digital geometry."
   },
   "summary": "Rhino and Grasshopper explorations.",
   "gallery": [
-    "/images/3D object no glare.png"
+    "/images/projects/computational-design/3D object no glare.png"
   ],
   "layoutBlocks": [
     {
       "photos": [
-        "/images/Screenshot 2026-12-08 142804.png"
+        "/images/projects/computational-design/Screenshot 2026-12-08 142804.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/3D object no glare.png"
+        "/images/projects/computational-design/3D object no glare.png"
       ],
       "_block": "photo1"
     }

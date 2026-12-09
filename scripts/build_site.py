@@ -46,3 +46,10 @@ order = json.loads((out / "content/project-order.json").read_text(encoding="utf-
 projects = [json.loads((out / "content/projects" / (slug + ".json")).read_text(encoding="utf-8")) for slug in order]
 assert [project["slug"] for project in projects] == order
 (out / "content/projects.json").write_text(json.dumps(projects, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+# Preserve old public media URLs for bookmarks and cached pages, without cluttering CMS Media.
+for move in json.loads((root / "scripts/media-migration-plan.json").read_text(encoding="utf-8"))["moves"]:
+    old, new = out / move["old"], out / move["new"]
+    if new.is_file() and not old.exists():
+        old.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(new, old)

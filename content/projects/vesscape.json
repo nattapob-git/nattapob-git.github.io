@@ -3,7 +3,7 @@
   "subtitle": "The Mueang Kung Pottery Hub",
   "location": "Chiang Mai",
   "category": "01 / Architectural thesis · 2026",
-  "cover": "/images/Vesscape.png",
+  "cover": "/images/projects/vesscape/Vesscape.png",
   "projectDescription": {
     "body": "Re-imagining the Mueang Kung pottery hub through open workshops, learning spaces and exhibitions inspired by traditional Nam Ton vessels. Individual thesis project.\n\nThe geometry of the traditional Nam Ton vessel informs curved enclosures and interconnected circular volumes. Clay plaster and terracotta connect the architecture to local material culture."
   },
@@ -11,51 +11,51 @@
   "layoutBlocks": [
     {
       "photos": [
-        "/images/set 4_8 - Photo (2).webp"
+        "/images/projects/vesscape/set 4_8 - Photo (2).webp"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/set 4_14 - Photo.webp"
+        "/images/projects/vesscape/set 4_14 - Photo.webp"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/set 4_30 - Photo.png"
+        "/images/projects/vesscape/set 4_30 - Photo.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/Exhibition inside.webp"
+        "/images/projects/vesscape/Exhibition inside.webp"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/exterior 2.webp"
+        "/images/projects/vesscape/exterior 2.webp"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/Craft room -1.png"
+        "/images/projects/vesscape/Craft room -1.png"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/detail plan1_80_001.jpg"
+        "/images/projects/vesscape/detail plan1_80_001.jpg"
       ],
       "_block": "photo1"
     },
     {
       "photos": [
-        "/images/roof plan [Converted] [Recovered].png",
-        "/images/ground floor plan.png",
-        "/images/Secound floor plan.png"
+        "/images/projects/vesscape/roof plan [Converted] [Recovered].png",
+        "/images/projects/vesscape/ground floor plan.png",
+        "/images/projects/vesscape/Secound floor plan.png"
       ],
       "_block": "slideshow"
     }
