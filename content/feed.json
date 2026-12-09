@@ -2,31 +2,26 @@
   {
     "title": "VESSCAPE",
     "slug": "vesscape",
-    "image": "/images/projects/vesscape/Vesscape.png",
-    "video": ""
+    "image": "/images/projects/vesscape/Vesscape.png"
   },
   {
     "title": "Courtyard at Talat Phlu",
     "slug": "talat-phlu",
-    "image": "/images/projects/talat-phlu/Talat Phlu Courtyard.png",
-    "video": ""
+    "image": "/images/projects/talat-phlu/Talat Phlu Courtyard.png"
   },
   {
     "title": "Green Connect",
     "slug": "green-connect",
-    "image": "/images/projects/green-connect/Greenconnect .png",
-    "video": ""
+    "image": "/images/projects/green-connect/Greenconnect .png"
   },
   {
     "title": "The Hope Museum",
     "slug": "hope-museum",
-    "image": "/images/projects/hope-museum/The hope Museum.png",
-    "video": ""
+    "image": "/images/projects/hope-museum/architecture_interior_web.webp"
   },
   {
     "title": "Stilt Living",
     "slug": "stilt-living",
-    "image": "/images/projects/stilt-living/stilt-living.png",
-    "video": ""
+    "image": "/images/projects/stilt-living/stilt-living.png"
   }
 ]
