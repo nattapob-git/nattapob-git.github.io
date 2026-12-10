@@ -1,11 +1,11 @@
 {
   "title": "VESSCAPE",
   "subtitle": "The Mueang Kung Pottery Hub",
-  "location": "Chiang Mai",
+  "location": "Hang Dong, Chiang Mai",
   "category": "01 / Architectural thesis · 2026",
   "cover": "/images/projects/vesscape/Vesscape.png",
   "projectDescription": {
-    "body": "Re-imagining the Mueang Kung pottery hub through open workshops, learning spaces and exhibitions inspired by traditional Nam Ton vessels. Individual thesis project.\n\nThe geometry of the traditional Nam Ton vessel informs curved enclosures and interconnected circular volumes. Clay plaster and terracotta connect the architecture to local material culture."
+    "body": "Traditional craft centers have gradually shifted from places of production to commercial environments, separating handmade objects from the stories, techniques and human labor behind them. VESSCAPE reimagines the Mueang Kung pottery hub in Hang Dong, Chiang Mai, as a living craft center that reconnects people with the act of making. Open workshops, learning spaces and exhibitions make craftsmanship visible, immersive and participatory.\n\nInspired by the traditional northern Thai Nam Ton water vessel, the design translates curved geometries of enclosure into interconnected circular volumes. These spaces support communal gathering, learning and cultural exchange. Clay plaster and terracotta express the local material culture, while a lightweight steel frame supports the continuous curved envelope and a concrete shell forms part of the structural system.\n\nBy reinterpreting inherited knowledge through contemporary architecture, VESSCAPE proposes a platform for collaboration, cultural exchange and future innovation."
   },
   "summary": "Re-imagining the Mueang Kung pottery hub through open workshops, learning spaces and exhibitions inspired by traditional Nam Ton vessels. Individual thesis project.",
   "layoutBlocks": [
@@ -61,8 +61,10 @@
     }
   ],
   "credits": {
+    "program": "Craft center / Architectural thesis",
     "year": "2025-2026",
-    "advisor": "Igor pantic "
+    "role": "Individual thesis project",
+    "advisor": "Igor Pantić"
   },
   "slug": "vesscape",
   "section": "work"

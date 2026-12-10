@@ -1,11 +1,11 @@
 {
   "title": "Green Connect",
   "subtitle": "Campus Life++",
-  "location": "KMUTT",
+  "location": "KMUTT Bang Khun Thian, Bangkok",
   "category": "05 / Masterplan · 2023",
   "cover": "/images/projects/green-connect/Greenconnect .png",
   "projectDescription": {
-    "body": "“Green Connect,” aims to design a multifaceted educational and recreational space that not only serves as a visitor attraction but more importantly, functions as a dynamic educational resource for Student and communities. Focusing on public engagement and education about the environment and sustainability, this project will encompass a series of roof and program These components will synergistically offer an immersive experience in understanding and appreciating diverse ecosystems and cultural landscapes."
+    "body": "Green Connect proposes a multifaceted educational and recreational landscape for KMUTT’s Bang Khun Thian campus, serving students, visitors and local communities. The project encourages public engagement and environmental education through interactive experiences and encounters with diverse ecosystems.\n\nA network of pavilions and pedestrian routes creates a convenient campus shortcut while supporting exploration and everyday social interaction. Planted roofs provide shade and improve the microclimate, and indoor and outdoor gathering spaces accommodate educational events, community programs and cultural celebrations.\n\nMarble, concrete and glass establish a cohesive architectural language that connects built spaces with the surrounding landscape."
   },
   "summary": "A campus landscape of green roofs, educational spaces and pedestrian connections.",
   "gallery": [
@@ -40,5 +40,10 @@
     }
   ],
   "slug": "green-connect",
-  "section": "work"
+  "section": "work",
+  "credits": {
+    "program": "Campus masterplan",
+    "year": "2023",
+    "role": "Individual project"
+  }
 }

@@ -1,11 +1,11 @@
 {
   "title": "Stilt Living",
   "subtitle": "Man on Water",
-  "location": "Samut Prakan",
+  "location": "Samut Prakan, Thailand",
   "category": "02 / Residential resilience · 2022",
   "cover": "/images/projects/stilt-living/stilt-living.png",
   "projectDescription": {
-    "body": "Inspired by traditional stilt houses, the proposal explores housing that remains connected to everyday life as water levels change.\n\nVertical pillars and buoyant units allow movement during floods; clusters and voids support shared spaces and boat access."
+    "body": "Stilt Living explores how architecture can adapt to changing water levels, drawing inspiration from traditional stilt houses in flood-prone communities. Rather than treating flooding solely as a threat, the proposal reinterprets elevated housing through a flexible system that allows everyday life to continue as water levels rise.\n\nHousing units are guided by vertical pillars and rollers, with air-filled containers providing buoyancy. The proposed movement system allows units to rise with floodwater while maintaining their relationship to the surrounding settlement.\n\nSingle and double units are arranged in clusters with shared spaces, side entrances and vertical circulation to encourage social interaction. Open areas and voids accommodate boat access during high water, connecting individual homes to a resilient collective living environment."
   },
   "summary": "Flood-adaptive housing inspired by traditional stilt houses, using vertical movement and clustered shared spaces.",
   "layoutBlocks": [
@@ -36,5 +36,10 @@
     }
   ],
   "slug": "stilt-living",
-  "section": "work"
+  "section": "work",
+  "credits": {
+    "program": "Flood-adaptive residential design",
+    "year": "2022",
+    "role": "Individual project"
+  }
 }

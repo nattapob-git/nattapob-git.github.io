@@ -1,11 +1,11 @@
 {
   "title": "Rooted Currents",
   "subtitle": "Regenerative Urban Design",
-  "location": "Guangzhou",
+  "location": "Changzhou Island, Guangzhou, China",
   "category": "07 / Competition · 2025",
   "cover": "/images/projects/rooted-currents/01_T07_Upscale_Using_Model_simple_00019__300KB.webp",
   "projectDescription": {
-    "body": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.\n\nSustained Living, Embraced Heritage and Protected Cycles connect walkable villages, adaptive reuse and integrated water management."
+    "body": "Rooted Currents is a regenerative urban design proposal for Changzhou Island, Guangzhou, addressing climate risks, cultural erosion and socio-economic stagnation. The proposal is organized around three strategies: Sustained Living, which promotes human-scale, walkable neighborhoods and resilient infrastructure; Embraced Heritage, which revitalizes Lingnan traditions, adaptive reuse and cultural economies; and Protected Cycles, which integrates water management, sponge city systems and renewable energy.\n\nCompact villages are connected through green mobility and cultural corridors, balancing living, working and leisure. Canals, wetlands and elevated ground transform flood-prone areas into civic landscapes that support ecological resilience and community life.\n\nModular building clusters reinterpret Lingnan architecture through passive environmental strategies and materials including cross-laminated timber, oyster-shell walls, low-carbon concrete, bamboo and clay. The proposal envisions a replicable model of island urbanism that thrives with nature rather than against it."
   },
   "summary": "Regenerative urban design for Changzhou Island through sustained living, embraced heritage and protected ecological cycles. Group competition project.",
   "layoutBlocks": [
@@ -48,5 +48,11 @@
     }
   ],
   "slug": "rooted-currents",
-  "section": "work"
+  "section": "work",
+  "credits": {
+    "program": "Regenerative urban design / Competition",
+    "year": "2025",
+    "role": "Group project",
+    "awards": "Winner Award — Designing Resilience Global 2025"
+  }
 }

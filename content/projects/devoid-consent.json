@@ -1,11 +1,11 @@
 {
   "title": "Devoid Consent",
   "subtitle": "Spatial Constraint & Agency",
-  "location": "Thailand",
+  "location": "Kongsiri Tannery Co., Ltd., Thailand",
   "category": "04 / Conceptual architecture · 2023",
   "cover": "/images/projects/devoid-consent/ChatGPT Image 15 ส.ค. 2569 22_58_25.png",
   "projectDescription": {
-    "body": "A group conceptual project translating the experience of industrial labor into an abstract spatial narrative.\n\nCompressed and expanding spaces, repetitive structures and contrasting raw and polished materials explore the tension between restriction and liberation."
+    "body": "Devoid Consent explores spatial constraint and agency through architecture, translating observations of workers’ living and working environments at Kongsiri Tannery into an abstract spatial narrative. Compressed and expanding spaces express the tension between restriction and liberation within labor-intensive environments.\n\nRepetitive structures and undulating facades draw on the rhythms of industrial labor. Contrasting raw and polished materials evoke the transformation of physical matter and human effort, while red wire-mesh surfaces and tilted edges translate the conceptual diagram into architectural form.\n\nMemories gathered during site visits inform a spatial timeline. Stairs, walkways and interconnected residential and communal areas become both circulation elements and symbolic expressions of the tannery’s history."
   },
   "summary": "A spatial narrative exploring constraint and agency through repetitive structures and contrasting materials.",
   "gallery": [
@@ -34,5 +34,10 @@
     }
   ],
   "slug": "devoid-consent",
-  "section": "work"
+  "section": "work",
+  "credits": {
+    "program": "Conceptual residential architecture",
+    "year": "2023",
+    "role": "Group project"
+  }
 }

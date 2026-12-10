@@ -3,9 +3,9 @@
   "subtitle": "3D Object Design",
   "cover": "/images/projects/computational-design/3D object no glare.png",
   "projectDescription": {
-    "body": "An exploration of computational design and digital geometry."
+    "body": "This computational design experiment develops a 30 × 30 × 30 cm object in Grasshopper, inspired by the interconnected motion of nuclear fission. Spherical geometries represent atoms, connected through pipes and Delaunay-based relationships to create a network resembling a chain reaction within an enclosed volume.\n\nCocoon meshing refines the continuous geometry, while Boolean operations carve negative spaces into the mass. The interplay between solid and void produces spatial depth and variation.\n\nThe form is subsequently refined with spatial variation and fabrication feasibility in mind, preserving its intricate connectivity and the visual impression of dynamic atomic structures."
   },
-  "summary": "Rhino and Grasshopper explorations.",
+  "summary": "A Grasshopper-based study of interconnected geometry, solid and void inspired by nuclear fission.",
   "gallery": [
     "/images/projects/computational-design/3D object no glare.png"
   ],
@@ -24,5 +24,12 @@
     }
   ],
   "slug": "computational-design",
-  "section": "lab"
+  "section": "lab",
+  "category": "10 / Computational design · 2023",
+  "credits": {
+    "program": "Computational 3D object design",
+    "year": "2023",
+    "role": "Group project",
+    "area": "30 × 30 × 30 cm (object dimensions)"
+  }
 }

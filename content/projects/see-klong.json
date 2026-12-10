@@ -1,12 +1,12 @@
 {
   "title": "See-Klong",
   "subtitle": "Public Furniture",
-  "category": "08 / Public furniture",
+  "category": "08 / Urban furniture competition · 2022",
   "cover": "/images/projects/see-klong/Enscape_2023-01-28-20-18-29_under1MB.webp",
   "projectDescription": {
-    "body": "Public furniture project from the selected works portfolio."
+    "body": "See-Klong is an urban furniture proposal developed for One Bangkok’s Seatscape & Beyond competition. Inspired by Bangkok’s historic canals and the Sampan Suan boats once used for transportation and trade, the design reinterprets the movement of water-based communities as a playful public seating experience.\n\nA seesaw-like bench encourages interaction and balance between users, while its curved overhead structure recalls the form of traditional wooden boats. Integrated spring supports reproduce a gentle rocking motion, inviting visitors to engage with each other and the city’s cultural memory.\n\nThe proposal was refined through workshops, prototype development and construction drawings, with One Bangkok Park identified as the intended setting. The project was selected among the competition’s ten finalists."
   },
-  "summary": "Public furniture exploration.",
+  "summary": "Interactive public seating inspired by Bangkok’s historic canals and traditional Sampan Suan boats.",
   "layoutBlocks": [
     {
       "photos": [
@@ -44,5 +44,12 @@
     }
   ],
   "slug": "see-klong",
-  "section": "work"
+  "section": "work",
+  "location": "One Bangkok, Lumphini, Bangkok",
+  "credits": {
+    "program": "Urban furniture / Seatscape & Beyond",
+    "year": "2022",
+    "role": "Group project",
+    "awards": "Top 10 Finalist — One Bangkok Urban Furniture Competition 2022"
+  }
 }

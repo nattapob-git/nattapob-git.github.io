@@ -1,12 +1,12 @@
 {
   "title": "Bamboo Spiral",
   "subtitle": "Mixed Reality Fabrication",
-  "category": "09 / Mixed reality fabrication",
+  "category": "09 / Mixed reality fabrication · 2023",
   "cover": "/images/projects/bamboo-spiral/ChatGPT Image 15 ส.ค. 2569 22_42_11.png",
   "projectDescription": {
-    "body": "An exploration of mixed reality fabrication."
+    "body": "Bamboo Spiral investigates the bending limits of bamboo without cutting, exploring the relationship between compression, tension and material flexibility. The spiral geometry balances fluidity and stability, highlighting bamboo’s natural structural behavior through an experimental fabrication process.\n\nMixed reality tools bridge digital design and physical construction. Fologram and QR-code tracking establish a shared reference origin, while HoloLens overlays guide manual point-by-point adjustments during assembly. A locking mechanism contributes to adaptability and stability.\n\nAfter the bamboo elements are tied together, the temporary timber frame is removed and the resulting structure is suspended. The experiment combines traditional craftsmanship with computational design and real-time digital guidance."
   },
-  "summary": "An exploration of mixed reality fabrication.",
+  "summary": "Experimental bamboo bending and fabrication guided by Fologram and HoloLens.",
   "layoutBlocks": [
     {
       "photos": [
@@ -41,5 +41,11 @@
     }
   ],
   "slug": "bamboo-spiral",
-  "section": "lab"
+  "section": "lab",
+  "location": "KMUTT Bang Khun Thian, Bangkok",
+  "credits": {
+    "program": "Mixed reality fabrication",
+    "year": "2023",
+    "role": "Group project"
+  }
 }

@@ -1,11 +1,11 @@
 {
   "title": "Courtyard at Talat Phlu",
   "subtitle": "Urban Infill",
-  "location": "Bangkok",
+  "location": "Talat Phlu, Bangkok",
   "category": "03 / Mixed-use · 2024",
   "cover": "/images/projects/talat-phlu/Talat Phlu Courtyard.png",
   "projectDescription": {
-    "body": "A mixed-use residential proposal that introduces communal courtyards, rooftop gardens, coworking and local retail into the historic Talat Phlu district.\n\nA central courtyard buffers the rear community while commercial programs address the street. Foldable aluminum screens allow residents to adjust sunlight and views."
+    "body": "Courtyard at Talat Phlu is a mixed-use residential proposal that seeks to strengthen community engagement while preserving the cultural identity of a historic Bangkok district known for its temples and street food. The project addresses the lack of communal leisure spaces through green courtyards, rooftop gardens, coworking spaces and local retail.\n\nA central courtyard creates a buffer toward the existing residential community, while commercial programs face the street to encourage public interaction. The building steps down toward Talat Phlu Sub Road to respond to the surrounding urban fabric. Sheltered walkways and planted gathering spaces provide comfortable areas for everyday activities.\n\nFoldable aluminum facade screens allow residents to regulate sunlight and maintain outward views. Residential layouts prioritize daylight and visual connections to greenery, including a 35-square-meter studio conceived as a starter home."
   },
   "summary": "Exploring shared spaces and courtyard living within an existing urban fabric.",
   "layoutBlocks": [
@@ -56,5 +56,10 @@
     }
   ],
   "slug": "talat-phlu",
-  "section": "work"
+  "section": "work",
+  "credits": {
+    "program": "Mixed-use residential development",
+    "year": "2024",
+    "role": "Individual project"
+  }
 }

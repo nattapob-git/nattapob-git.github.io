@@ -1,11 +1,11 @@
 {
   "title": "The Hope Museum",
   "subtitle": "Contemporary Art & Cultural Center",
-  "location": "Bangkok",
+  "location": "Thonburi, Bangkok",
   "category": "06 / Cultural architecture · 2023",
   "cover": "/images/projects/hope-museum/The hope Museum.png",
   "projectDescription": {
-    "body": "A group project beneath Rama VIII Bridge that reconnects the Thonburi riverside with surrounding communities.\n\nThe suggested initiative involves a thorough design proposal with the goal of creating the Community Cultural and Contemporary Art Center. This envisioned center is strategically positioned on the right bank of the Chao Phraya River, in close proximity to the renowned Rama VIII Bridge. The design seeks to seamlessly blend into the picturesque surroundings, offering a vibrant space dedicated to promoting community involvement, showcasing contemporary art, and functioning as a central hub for cultural expression and interaction."
+    "body": "The Hope Museum is a community cultural and contemporary art center proposed beneath Rama VIII Bridge on the Thonburi riverside. It seeks to reconnect surrounding communities, celebrate traditional and contemporary artistic expression, and respond to historical site transformations and environmental concerns associated with Bang Yi Khan Canal.\n\nThe museum combines exhibition spaces, community facilities and a public park, using pedestrian routes to connect neighborhoods with the waterfront. The program includes temporary exhibitions, painting and sculpture galleries, interactive displays and an auditorium, creating a platform for Thai artists and cultural exchange.\n\nA triangular steel framework articulates the architectural form, while open stairs and an elevator core connect the exhibition levels. The proposal brings heritage and contemporary creativity together as a shared cultural destination for residents and visitors."
   },
   "summary": "A contemporary art center reconnecting communities and the Thonburi riverside.",
   "layoutBlocks": [
@@ -53,5 +53,10 @@
     }
   ],
   "slug": "hope-museum",
-  "section": "work"
+  "section": "work",
+  "credits": {
+    "program": "Community Cultural and Contemporary Art Center (CCAC)",
+    "year": "2023",
+    "role": "Group project"
+  }
 }
