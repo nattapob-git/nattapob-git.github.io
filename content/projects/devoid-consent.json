@@ -31,13 +31,20 @@
         "/images/projects/devoid-consent/facade_00035_web.webp"
       ],
       "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/projects/devoid-consent/plan1.png",
+        "/images/projects/devoid-consent/plan2.png"
+      ],
+      "_block": "slideshow"
     }
   ],
-  "slug": "devoid-consent",
-  "section": "work",
   "credits": {
-    "program": "Conceptual residential architecture",
     "year": "2023",
+    "program": "Conceptual residential architecture",
     "role": "Group project"
-  }
+  },
+  "slug": "devoid-consent",
+  "section": "work"
 }
