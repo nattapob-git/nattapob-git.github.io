@@ -26,6 +26,21 @@
         "/images/projects/see-klong/ViewCapture20230128_152245.png"
       ],
       "_block": "photo1"
+    },
+    {
+      "leftPhotos": [
+        "/images/1.2.png",
+        "/images/1.3.png",
+        "/images/projects/see-klong/1.1.png",
+        "/images/projects/see-klong/1.8.png"
+      ],
+      "rightPhotos": [
+        "/images/projects/see-klong/1.4.png",
+        "/images/projects/see-klong/1.5.png",
+        "/images/projects/see-klong/1.6.png",
+        "/images/projects/see-klong/1.7.png"
+      ],
+      "_block": "gallery2"
     }
   ],
   "slug": "see-klong",
