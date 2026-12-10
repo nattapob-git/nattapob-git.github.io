@@ -96,6 +96,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
@@ -203,6 +214,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
@@ -310,6 +332,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
@@ -417,6 +450,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
@@ -524,6 +568,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
@@ -631,6 +686,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
@@ -738,6 +804,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
@@ -845,6 +922,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
@@ -956,6 +1044,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
@@ -1063,6 +1162,17 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: body, label: Paragraphs, type: text }
+              - name: gallery2
+                label: 2 Columns — Dual Gallery
+                fields:
+                  - name: leftPhotos
+                    label: Left column slides
+                    type: image
+                    options: { multiple: true, unique: true }
+                  - name: rightPhotos
+                    label: Right column slides
+                    type: image
+                    options: { multiple: true, unique: true }
               - name: slideshow
                 label: Gallery Slideshow
                 fields:
