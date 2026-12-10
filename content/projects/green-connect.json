@@ -37,13 +37,19 @@
         "/images/projects/green-connect/Curtain Wall.png"
       ],
       "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/Artboard_3_web_optimized.webp"
+      ],
+      "_block": "photo1"
     }
   ],
-  "slug": "green-connect",
-  "section": "work",
   "credits": {
-    "program": "Campus masterplan",
     "year": "2023",
+    "program": "Campus masterplan",
     "role": "Individual project"
-  }
+  },
+  "slug": "green-connect",
+  "section": "work"
 }
