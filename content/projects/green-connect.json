@@ -40,9 +40,10 @@
     },
     {
       "photos": [
-        "/images/Artboard_3_web_optimized.webp"
+        "/images/Artboard_3_web_optimized.webp",
+        "/images/projects/green-connect/Curtain Wall.png"
       ],
-      "_block": "photo1"
+      "_block": "photo2"
     }
   ],
   "credits": {
