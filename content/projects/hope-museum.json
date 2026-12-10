@@ -23,12 +23,6 @@
     },
     {
       "photos": [
-        "/images/projects/hope-museum/36.png"
-      ],
-      "_block": "photo1"
-    },
-    {
-      "photos": [
         "/images/projects/hope-museum/architecture_daylight_web.webp"
       ],
       "_block": "photo1"
@@ -50,13 +44,25 @@
         "/images/projects/hope-museum/architecture_staircase_web.webp"
       ],
       "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/projects/hope-museum/plate_web_optimized.webp"
+      ],
+      "_block": "photo1"
+    },
+    {
+      "photos": [
+        "/images/projects/hope-museum/36.png"
+      ],
+      "_block": "photo1"
     }
   ],
-  "slug": "hope-museum",
-  "section": "work",
   "credits": {
-    "program": "Community Cultural and Contemporary Art Center (CCAC)",
     "year": "2023",
+    "program": "Community Cultural and Contemporary Art Center (CCAC)",
     "role": "Group project"
-  }
+  },
+  "slug": "hope-museum",
+  "section": "work"
 }
