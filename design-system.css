@@ -212,3 +212,6 @@ body>header{border-bottom:1px solid #d5d5d0}
 .project-layout .layout-dual-gallery .fade-gallery{width:100%;margin:0;min-width:0;aspect-ratio:4/3}
 .project-layout .layout-dual-gallery .fade-gallery:fullscreen,.project-layout .layout-dual-gallery .fade-gallery.fade-expanded{aspect-ratio:auto}
 @media(max-width:650px){.project-layout .layout-dual-gallery{grid-template-columns:minmax(0,1fr);gap:12px}}
+
+/* Clean dual gallery: imagery only, no visible overlay controls. */
+.project-layout .layout-dual-gallery .fade-gallery :is(.fade-arrow,.fade-dots,.fade-pause,.fade-full){display:none!important}
