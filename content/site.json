@@ -1,3 +1,7 @@
 {
-  "cover": "/images/website/Image2-min.png"
+  "cover": "/images/website/Image2-min.png",
+  "footer": {
+    "email": "nattapob.cm@gmail.com",
+    "instagram": "https://www.instagram.com/nattapob_zaaa/"
+  }
 }
