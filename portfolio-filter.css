@@ -1,0 +1,30 @@
+/* Selected Works only. No styles are applied to the cover or other sections. */
+#work .portfolio-filter-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 24px}
+#work .portfolio-filter-heading h2{margin:0}
+#work .portfolio-filter-trigger,.portfolio-filter-panel button{font:inherit;color:#191919;cursor:pointer}
+#work .portfolio-filter-trigger{display:inline-flex;align-items:center;gap:12px;flex-shrink:0;border:1px solid #191919;background:#fff;padding:9px 15px;min-height:44px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+#work .portfolio-filter-trigger:hover,.portfolio-filter-panel .pf-clear:hover{background:#191919;color:#fff}
+#work .portfolio-filter-trigger svg{width:18px;height:18px}
+#work .project[hidden],#work .portfolio-filter-empty[hidden]{display:none!important}
+#work .portfolio-filter-empty{margin:24px 0;color:#666}
+.portfolio-filter-panel{position:fixed;inset:0 0 0 auto;margin:0;width:min(440px,100%);max-width:100%;height:100%;height:100dvh;max-height:100%;overflow:auto;border:0;border-left:1px solid #bbb;background:#fff;color:#191919;padding:clamp(24px,4vw,40px);font:16px/1.5 Arial,Helvetica,sans-serif}
+.portfolio-filter-panel::backdrop{background:rgba(0,0,0,.38)}
+.portfolio-filter-panel[open]{animation:pf-slide-in .24s ease-out}
+@keyframes pf-slide-in{from{transform:translateX(100%)}to{transform:translateX(0)}}
+html:has(.portfolio-filter-panel[open]){overflow:hidden}
+.pf-panel-top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:20px;border-bottom:1px solid #bbb}
+.portfolio-filter-panel h2{font-size:28px;letter-spacing:-.045em;margin:0;font-weight:500;line-height:1.2}
+.portfolio-filter-panel .pf-close{background:none;border:0;font-size:28px;line-height:1;padding:6px;min-width:44px;min-height:44px}
+.pf-label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin:26px 0 10px;color:#555}
+.pf-search{width:100%;height:44px;border:1px solid #aaa;background:#fff;border-radius:0;padding:8px 12px;font:inherit;color:#191919}
+.pf-group{border:0;padding:0;margin:24px 0;min-width:0}
+.pf-group legend{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#555;margin-bottom:10px;padding:0}
+.pf-options{display:flex;flex-wrap:wrap;gap:8px}
+.portfolio-filter-panel .pf-tag{font-size:13px;background:white;border:1px solid #aaa;padding:7px 12px;min-height:38px;text-align:left;border-radius:0}
+.portfolio-filter-panel .pf-tag[aria-pressed=true]{background:#191919;color:#fff;border-color:#191919}
+.portfolio-filter-panel :focus-visible,#work .portfolio-filter-trigger:focus-visible{outline:2px solid #555;outline-offset:3px}
+.pf-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:20px;margin-top:28px;border-top:1px solid #bbb}
+.pf-count{font-size:13px;color:#555}
+.portfolio-filter-panel .pf-clear{background:white;border:1px solid #191919;padding:8px 12px;font-size:13px;min-height:42px}
+@media(max-width:650px){.portfolio-filter-panel{width:100%;border-left:0;padding:24px}#work .portfolio-filter-heading{gap:12px;align-items:center}#work .portfolio-filter-trigger{gap:7px;padding:8px 10px;letter-spacing:.02em}#work .portfolio-filter-trigger svg{width:15px}}
+@media(prefers-reduced-motion:reduce){.portfolio-filter-panel[open]{animation:none}}
