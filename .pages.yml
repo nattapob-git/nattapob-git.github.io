@@ -1231,7 +1231,8 @@ content:
     list: true
     fields:
       - { name: title, label: Activity title, type: string, required: true }
-      - { name: date, label: Date, type: date, required: true }
+      - { name: date, label: Start / activity date, type: date, required: true }
+      - { name: endDate, label: End date (optional), type: date }
       - { name: category, type: string }
       - { name: location, type: string }
       - { name: description, type: text }
