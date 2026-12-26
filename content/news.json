@@ -35,8 +35,15 @@
     "location": "Khlong San, Bangkok, Thailand",
     "description": "Participated in a five-day drawing workshop at KMUTT exploring the architectural heritage and evolving urban fabric of Khlong San.",
     "slug": "inclusive-disegno-kmutt-workshop",
-    "details": "Held from 31 March to 4 April 2025, the workshop combined a walking survey, observational drawing and collaborative creative exercises. Students examined the relationship between historic shophouses, religious buildings and contemporary urban development, culminating in a collective presentation.",
-    "relatedUrl": "https://www.hlarchitects.net/#/kmutt-workshop/"
+    "details": "Held from 31 March to 4 April 2025, the workshop combined a walking survey, observational drawing and collaborative creative exercises. Students examined the relationship between historic shophouses, religious buildings and contemporary urban development, culminating in a collective presentation.\n\nImages: The Projective Archive (HL Architects).",
+    "relatedUrl": "https://www.hlarchitects.net/#/kmutt-workshop/",
+    "cover": "/images/news/inclusive-disegno/presentation.jpg",
+    "gallery": [
+      "/images/news/inclusive-disegno/field-study.jpg",
+      "/images/news/inclusive-disegno/studio-work.jpg",
+      "/images/news/inclusive-disegno/drawing-process.jpg",
+      "/images/news/inclusive-disegno/collective-drawing.jpg"
+    ]
   },
   {
     "title": "Ranong / Ngao Field Workshop",
