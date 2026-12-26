@@ -46,7 +46,9 @@
       "/images/news/inclusive-disegno/drawing-process.jpg",
       "/images/news/inclusive-disegno/collective-drawing.jpg"
     ],
-    "endDate": "2025-04-04"
+    "endDate": "2025-04-04",
+    "poster": "/images/news/inclusive-disegno/workshop-poster.webp",
+    "posterCredit": "Workshop poster · KMUTT SoA+D / NCKU Architecture."
   },
   {
     "title": "Ranong / Ngao Field Workshop",
