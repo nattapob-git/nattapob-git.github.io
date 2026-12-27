@@ -12,7 +12,9 @@
       "/images/news/IMG_9414.jpg",
       "/images/news/IMG_9548.jpg"
     ],
-    "details": "VESSCAPE reimagines the pottery hub in Chiang Mai as a centre for craft production, public learning and cultural exchange. Inspired by the traditional Nam Ton vessel, the design integrates workshops, exhibitions and communal spaces. Nattapob also served on the exhibition’s finance and sponsorship team."
+    "details": "VESSCAPE reimagines the pottery hub in Chiang Mai as a centre for craft production, public learning and cultural exchange. Inspired by the traditional Nam Ton vessel, the design integrates workshops, exhibitions and communal spaces. Nattapob also served on the exhibition’s finance and sponsorship team.",
+    "endDate": "2026-07-12",
+    "projectSlug": "vesscape"
   },
   {
     "title": "Designing Resilience Global — Rooted Currents",
@@ -26,7 +28,8 @@
     "relatedUrl": "https://www.kmutt.ac.th/en/news/kmutt-pride-honours/09/07/2025/89883/",
     "poster": "/images/news/rooted-currents-competition-poster.webp",
     "posterCredit": "Competition poster © 2025 Rooted Currents Design Team, SoA+D, KMUTT. Published as Figure 8 in the Journal of Chinese Architecture and Urbanism.",
-    "publicationUrl": "https://article.accscience.com/journal/JCAU/online_first/jcau026170031/article_jcau0261700311_64e168.pdf#page=17"
+    "publicationUrl": "https://article.accscience.com/journal/JCAU/online_first/jcau026170031/article_jcau0261700311_64e168.pdf#page=17",
+    "projectSlug": "rooted-currents"
   },
   {
     "title": "Inclusive Disegno — KMUTT Drawing Workshop",
@@ -68,7 +71,8 @@
       "/images/news/ranong-field-workshop/exhibition-03.jpg",
       "/images/news/ranong-field-workshop/exhibition-04.jpg"
     ],
-    "details": "The workshop combined site visits, landscape observation and collaborative design studies to examine the relationship between industrial heritage, local settlements and contemporary architectural opportunities. The resulting studies were presented in an exhibition."
+    "details": "The workshop combined site visits, landscape observation and collaborative design studies to examine the relationship between industrial heritage, local settlements and contemporary architectural opportunities. The resulting studies were presented in an exhibition.",
+    "endDate": "2024-09-28"
   },
   {
     "title": "One Bangkok Urban Furniture Competition 2022 — Seatscape & Beyond",
@@ -79,7 +83,8 @@
     "cover": "/images/news/Screenshot 2026-12-08 234728.png",
     "slug": "one-bangkok-urban-furniture-competition-2022",
     "details": "Organised by One Bangkok in collaboration with THINKK Studio, the competition explored public seating as a means of encouraging social interaction. The selected proposals underwent design mentorship and prototype development before being showcased at the Grand Postal Building in Bang Rak.",
-    "relatedUrl": "https://www.onebangkok.com/en/press-media/seatscape-beyond/"
+    "relatedUrl": "https://www.onebangkok.com/en/press-media/seatscape-beyond/",
+    "projectSlug": "see-klong"
   },
   {
     "title": "Living with Water Competition 2023 — Stilt Living",
@@ -93,6 +98,7 @@
       "/images/news/living-with-water-2023/exhibition.jpg",
       "/images/news/living-with-water-2023/presentation.jpg"
     ],
-    "relatedUrl": "https://nattapob-git.github.io/projects/stilt-living.html"
+    "relatedUrl": "https://nattapob-git.github.io/projects/stilt-living.html",
+    "projectSlug": "stilt-living"
   }
 ]
