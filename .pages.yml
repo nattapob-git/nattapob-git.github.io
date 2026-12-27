@@ -1246,6 +1246,7 @@ content:
           multiple: true
           unique: true
       - { name: relatedUrl, label: Related link, type: string }
+      - { name: projectSlug, label: Portfolio project ID (optional), type: string }
       - { name: poster, label: Competition poster (optional), type: image }
       - { name: posterCredit, label: Poster credit (optional), type: string }
       - { name: publicationUrl, label: Publication link (optional), type: string }
